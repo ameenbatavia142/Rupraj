@@ -1,0 +1,903 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="Product.master.cs" Inherits="Product" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head runat="server">
+    <meta charset="utf-8" content="" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<title>RupRaj Technical Services</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<meta name="description" content="Free HTML5 Website Template by gettemplates.co" />
+	<meta name="keywords" content="" />
+	<meta name="author" content="gettemplates.co" />
+
+  	<!-- Facebook and Twitter integration -->
+	<meta property="og:title" content=""/>
+	<meta property="og:image" content=""/>
+	<meta property="og:url" content=""/>
+	<meta property="og:site_name" content=""/>
+	<meta property="og:description" content=""/>
+	<meta name="twitter:title" content="" />
+	<meta name="twitter:image" content="" />
+	<meta name="twitter:url" content="" />
+	<meta name="twitter:card" content="" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style id="Style1" runat="server" type="text/css">
+#mainpara {
+	width:70%;
+	margin:0 auto;
+	padding:0;
+	border-radius:10px;
+	background-color:gray;
+	text-align:center;
+}
+#header, #topleft {
+	list-style:none;
+	text-align:center;
+}
+#header li a, #topleft li a, #header ul li a {
+	text-decoration:none;
+	padding:0 1em;
+}
+#topleft {
+	float:right;
+}
+#header, #header ul {
+	margin:0;
+	padding:0;
+	list-style:none;
+}
+#topleft li {
+	float:left;
+	margin:0 1em 0 0;
+	background-color:lightgray;
+}
+#header {
+	display:inline-block;
+	font-size: 150%;
+	margin:10px 0 0;
+}
+#header > li {
+	display: inline-block;
+	margin: 0 10px 10px 0;
+	
+}
+#header  li{	position:relative;}
+#header li a {
+	display:block;
+	padding:5px 15px;
+}
+#header ul {
+	position:absolute;
+	top:100%;
+	left:0;
+	margin-left:-999em;
+	width:220px;
+	background:#fff;;
+    z-index: 5;
+}
+#header li:hover {
+	background-color: #fff;
+}
+#header ul li {
+	display:block;
+	text-align:left;
+	font-size:16px;
+	margin:0;
+}
+#header ul li a{padding:10px;}
+#header li:hover > ul {
+	margin:0;
+}
+#header li li:hover a{background:#fff;}
+#header li li:hover > ul {
+	margin:0;
+	left:-100%;
+	top:0;
+	background:#fff;
+    color: #009241;
+}
+
+#header li li li:hover a{background:#fff}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #f1f1f1;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    z-index: 1;
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+
+li.dropbtn:hover .dropdown-content {
+    display: block;
+    z-index: 3;
+}
+
+/* FOOTER */
+.topfooter{
+    background:#0f172a;
+    color:#ffffff;
+    padding:70px 0 30px;
+}
+
+.footer-title{
+    color:#ffffff;
+    font-size:18px;
+    font-weight:300;
+    margin-bottom:25px;
+    font-family:'Montserrat',sans-serif;
+}
+
+.footer-desc{
+    color:#cbd5e1;
+    margin-bottom:25px;
+    line-height:1.8;
+}
+
+.topfooter p{
+    color:#cbd5e1;
+    line-height:1.8;
+}
+
+.topfooter i{
+    color:#00b894;
+    width:25px;
+    margin-right:10px;
+}
+
+.topfooter a{
+    color:#cbd5e1;
+    transition:.3s;
+}
+
+.topfooter a:hover{
+    color:#00b894;
+    text-decoration:none;
+}
+
+.footer-links{
+    list-style:none;
+    padding:0;
+}
+
+.footer-links li{
+    margin-bottom:12px;
+}
+
+.footer-input{
+    width:100%;
+    padding:12px 15px;
+    border:none;
+    border-radius:8px;
+    margin-bottom:12px;
+    color:#333;
+}
+
+.footer-btn{
+    background:#00b894;
+    color:#fff;
+    border:none;
+    padding:12px 30px;
+    border-radius:8px;
+    font-weight:600;
+}
+
+.footer-btn:hover{
+    background:#009b7f;
+}
+
+.footer-divider{
+    border-color:rgba(255,255,255,.1);
+    margin-top:50px;
+}
+
+.row .copyright{
+    text-align:center !important;
+    width:100%;
+    margin:25px auto 0;
+    color:#94a3b8;
+    font-size:15px;
+    line-height:1.8;
+}
+
+.copyright a{
+    color:#00b894;
+}
+
+/* ==========================================
+   PRODUCT SIDEBAR
+========================================== */
+
+.gtco-accordion {
+    background: #ffffff;
+    border: 1px solid #e8edf3;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(0,0,0,.06);
+    transition: all .3s ease;
+}
+
+.gtco-accordion:hover{
+    box-shadow:0 12px 30px rgba(0,0,0,.10);
+}
+
+/* ==========================================
+   MAIN CATEGORY
+========================================== */
+
+.gtco-accordion-heading{
+
+background:none;
+
+padding:8px 0;
+
+border:none;
+
+}
+
+.gtco-accordion-heading h3{
+
+font-size:16px;
+
+font-weight:600;
+
+color:#444;
+
+}
+.gtco-accordion-heading .icon img{
+    width:18px;
+    transition:.3s;
+}
+
+.gtco-accordion.active .icon img{
+    transform:rotate(90deg);
+}
+
+/* ==========================================
+   CONTENT
+========================================== */
+
+.gtco-accordion-content{
+
+    background:#fff;
+    padding:18px;
+}
+
+.inner{
+    padding:0;
+}
+
+/* ==========================================
+   SUB ACCORDION
+========================================== */
+
+.icon-1{
+    display:inline-block;
+    margin-right:10px;
+}
+
+.icon-1 img{
+    width:14px;
+}
+
+.gtco-accordion-content .gtco-accordion{
+
+    border:none;
+    box-shadow:none;
+    margin-bottom:10px;
+}
+
+.gtco-accordion-content .gtco-accordion-heading{
+
+    background:#F5F8FC;
+    color:#0B4F8A;
+    border-radius:8px;
+    padding:12px 15px;
+}
+
+.gtco-accordion-content .gtco-accordion-heading h3{
+
+    color:#0B4F8A !important;
+    font-size:16px;
+
+}
+
+/* ==========================================
+   PRODUCT LINKS
+========================================== */
+.inner {
+    margin: 0;
+    padding: 0;
+}
+.inner li{
+
+list-style:none; margin:0; padding:0;
+
+}
+
+.inner li a
+.sidebarpoint a
+{
+
+ display: block;
+    padding: 4px 14x;      /* Reduced from 8px 18px */
+    line-height: 18px;
+    font-size: 14px;        /* Same font size */
+           /* Same font weight */
+    font-family: inherit;
+    color: #555;
+    border-left: 3px solid transparent;
+    transition: all .25s ease;
+
+}
+
+.inner li a:hover{
+
+ background: #eef6ff;
+    border-left-color: #0b63ce;
+    color: #0b63ce;
+    padding-left: 20px;
+
+}
+/* ==========================================
+   SIMPLE LINKS
+========================================== */
+
+/* ==========================================
+   SIMPLE LINKS
+========================================== */
+
+.sidebarpoint{
+    margin:0;
+}
+
+.sidebarpoint a{
+    display:block;
+    padding:5px 16px;
+    font-size:14px;
+    font-weight:500;
+    line-height:20px;
+    color:#555;
+    text-decoration:none;
+    transition:.25s;
+}
+
+.sidebarpoint a:hover{
+    background:#eef6ff;
+    color:#0b63ce;
+    padding-left:20px;
+}
+/* ==========================================
+   REMOVE OLD BORDER
+========================================== */
+
+.bb{
+
+    border:none !important;
+
+}
+.icon i{
+    color:#fff;
+    font-size:16px;
+    transition:.3s; padding-top:10px;
+}
+
+.icon-1 i{
+    color:#0B4F8A;
+    font-size:13px; padding-top:10px;
+}
+.sidebar-box{
+
+background:#fff;
+
+border-radius:12px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+padding:25px;
+
+}
+.sidebar-title{
+
+font-size:22px;
+
+font-weight:700;
+
+color:#004b8d;
+
+margin-bottom:25px;
+
+padding-bottom:12px;
+
+border-bottom:3px solid #f28c28;
+
+}
+.category-title{
+
+font-size:18px;
+font-weight:600;
+color:#fff;
+margin-top:6px;
+margin-bottom:3px;
+padding-bottom:2px;
+}
+.sidebar-list{
+    margin:0;
+    padding:0;
+}
+
+.sidebar-list li{
+    list-style:none;
+    margin:0;
+}
+
+.sidebar-list li a{
+    display:block;
+    padding:5px 16px;      /* Smaller height */
+    font-size:14px;
+    font-weight:500;
+    line-height:20px;
+    color:#555;
+    text-decoration:none;
+    border-left:3px solid transparent;
+    transition:.25s ease;
+}
+
+.sidebar-list li a:hover{
+    background:#eef6ff;
+    color:#0b63ce;
+    border-left-color:#0b63ce;
+    padding-left:20px;
+}
+</style>
+
+<link rel="stylesheet" href="css/font-awesome.css" />
+	<!-- Animate.css -->
+	<link rel="stylesheet" href="css/animate.css" />
+	<!-- Icomoon Icon Fonts-->
+	<link rel="stylesheet" href="css/icomoon.css" />
+	<!-- Themify Icons-->
+	<link rel="stylesheet" href="css/themify-icons.css" />
+	<!-- Bootstrap  -->
+	<link rel="stylesheet" href="css/bootstrap.css" />
+	<!-- Magnific Popup -->
+	<link rel="stylesheet" href="css/magnific-popup.css" />
+	<!-- Owl Carousel  -->
+	<link rel="stylesheet" href="css/owl.carousel.min.css" />
+	<link rel="stylesheet" href="css/owl.theme.default.min.css" />
+	<!-- Flexslider -->
+	<link rel="stylesheet" href="css/flexslider.css" />
+        <link rel="stylesheet" href="css/styles.css" />
+	<!-- Theme style  -->
+	<link rel="stylesheet" href="css/style.css" />
+ <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js" type="text/javascript"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" type="text/javascript"></script>
+	<!-- Modernizr JS -->
+	<script src="js/modernizr-2.6.2.min.js" type="text/javascript"></script>
+        <script src="js/script.js" type="text/javascript"></script>
+       <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <asp:ContentPlaceHolder id="head" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+
+
+<body>
+    <form id="form1" runat="server">
+     <div class="gtco-loader"></div>
+	
+	<div id="page">
+       <div class="container-fluid top">
+    <div class="container">
+       <span class="text-left top-text"><img src="images/phonew.png" alt="Phone" />+91 (079) 26401052, 40021052</span>
+      <span class="text-right top-text right"><img src="images/emailw.png" alt="Email" /><a href="mailto:sales@rupraj.com" style="color:#fff"> sales@rupraj.com</a></span>
+    </div>
+    </div> 
+	<nav class="navbar navbar-inverse" id="navbar">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#myNavbar">
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>                        
+      </button>
+      <a class="navbar-brand" href="Index.aspx"><img src="images/logoheader.png" class="img-responsive" alt="Logo"></a>
+    </div>
+    <div class="collapse navbar-collapse" id="myNavbar">
+      <ul class="nav navbar-nav navbar-right">
+           <li class="active"><a href="Index.aspx">Home</a></li>
+        <li><a href="About.aspx">About</a></li>
+        <li class="dropdown">
+          <a class="dropdown-toggle" data-toggle="dropdown" href="#">Product <span class="caret"></span></a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-toggle3" href="#">Mechanical products <span class="caret"></span></a>
+            <ul class="dropdown-menu3">
+            <li><a class="dropdown-toggle7" href="#">Air Pollution Control<span class="caret"></span></a>
+                 <ul class="dropdown-menu7">
+            <li><a href="Filter-Bags-and-Bags-Cages.aspx">Filter Bags</a></li>
+            <li><a href="Bags-Cages.aspx">Wire Cages</a></li>
+            <li><a href="Dust-Supression.aspx">Dust Suppression Systems</a></li>
+            <li><a href="Dust-Collectors.aspx">Dust Collectors</a></li>
+            
+          </ul>
+            </li>
+             <li><a class="dropdown-toggle8" href="#">Material Handling<span class="caret"></span></a>
+                 <ul class="dropdown-menu8">
+            <li><a href="Belt-Conveyor.aspx">Idlers and Rollers</a></li>
+            <li><a href="Belt-Conveyor-Pulleys.aspx">Belt Conveyor Pulleys & Frames</a></li>
+            <li><a href="Bulk-Flow.aspx">Bulk Solid Flow </a></li>
+            <li><a href="BeltPro.aspx">Splicing And Repair Materials</a></li>
+          </ul>
+            </li>
+            <li><a href="Sonic-Horns.aspx">Sonic Horns</a></li>            
+            <li><a href="Industrial-Fans.aspx">Industrial Fans</a></li>   
+            </ul>
+            </li>
+            <li><a class="dropdown-toggle4" href="#!">Electrical products <span class="caret"></span></a>
+             <ul class="dropdown-menu4">
+            <li><a class="dropdown-toggle8" href="#">Lighting Solutions<span class="caret"></span></a>
+            <ul class="dropdown-menu8">
+            <li><a href="Luminaries.aspx">Luminaries</a></li>
+            <li><a href="Luminaries-1.aspx">Street light Poles & High Mast</a></li>
+            </ul>
+            </li>            
+            <li><a href="Thermal-Imager.aspx">Thermal imaging</a></li>
+           <%-- <li><a href="#">Power & Control Cables</a></li>
+            <li><a href="#">Power & Distributions Transformers</a></li>--%>
+          </ul>
+            </li>
+            <li><a class="dropdown-toggle5" href="#">Instrument product Range<span class="caret"></span></a>
+            <ul class="dropdown-menu5">
+            <li><a class="dropdown-toggle8" href="#">Process Parameter Instruments<span class="caret"></span></a>
+            <ul class="dropdown-menu8">
+            <li><a href="Flue_Gas.aspx">Flue Gas Analyzer</a></li>
+            <li><a href="Pressure.aspx">Pressure</a></li>
+            <li><a href="#">Anemometer</a></li>
+            <li><a href="Temperature1.aspx">Temperature </a></li>
+            <li><a href="Humidity.aspx">Humidity</a></li>
+            <li><a href="Data-Loggers.aspx">Data logger</a></li>
+            <li><a href="Others.aspx">Measurement Instruments</a></li>
+            </ul>
+            </li>
+            <li><a href="Electrical-Instruments.aspx">Electrical Instruments</a></li>
+            <li><a href="#">Environment & Safety instruments</a></li>
+          </ul>
+            </li>
+            <li><a  class="dropdown-toggle6" href="#">Steel Range <span class="caret"></span></a>
+              <ul class="dropdown-menu6">
+           <li><a href="TMT-Bars.aspx">TMT Bars</a></li>
+            <li><a href="Pipes.aspx">Pipes</a></li>            
+            <li><a href="Structural-Steel.aspx">Structural Steel</a></li>
+            <li><a href="Pipes.aspx">Pipe Fittings</a></li>
+           
+          </ul>
+            </li>
+          </ul>
+        </li>
+       
+          <li><a href="Technology_Partners.aspx" >Technology Partners </a></li>
+          <li><a class="dropdown-toggle2">Resources <span class="caret"></span></a>
+          <ul class="dropdown-menu2">
+           <li><a href="Certificate.aspx">Certificates</a></li>
+            <li><a href="Download.aspx">Catalogues</a></li>
+          </ul>
+          </li>
+          <%--<li><a href="Enquiry.aspx">Enquiry</a></li>--%>
+        <li><a href="Contact.aspx">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+   
+    <div>
+        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+            <!-- Heading -->
+        </asp:ContentPlaceHolder>
+    </div>
+
+    <div class="gtco-section" data-section="faq">
+      <div class="gtco-container">
+        <div class="row">
+        <div class="col-sm-12 col-md-12 col-xs-12 col-lg-12 p0">
+        <div class="col-sm-4 col-md-4 col-lg-4 col-xs-12 responpadd">
+        
+            <div class="gtco-accordion active">
+              <div class="gtco-accordion-heading bb">
+                <div class="icon"> <i class="fas fa-chevron-right"></i></div>
+                <h4 class="category-title">Mechanical Products</h4>
+              </div>
+              <div class="gtco-accordion-content" style="display: block;">
+                <div class="inner">
+                  <div class="gtco-accordion">
+              <div class="gtco-accordion-heading">
+                <div class="icon-1"><img src="images/arro-blue.png" /></div>
+                <h3>Air Pollution Control</h3>
+              </div>
+              <div class="gtco-accordion-content" style="display: none;">
+               <div class="inner">
+    <ul class="sidebar-list">
+        <li><a href="Filter-Bags-and-Bags-Cages.aspx">Filter Bags</a></li>
+        <li><a href="Bags-Cages.aspx">Wire Cages</a></li>
+        <li><a href="Dust-Supression.aspx">Dust Suppression Systems</a></li>
+        <li><a href="Dust-Collectors.aspx">Dust Collectors</a></li>
+    </ul>
+</div>
+              </div>
+            </div>
+                <div class="gtco-accordion">
+              <div class="gtco-accordion-heading bb">
+                <div class="icon-1"><img src="images/arro-blue.png" /></div>
+                <h3 style="color: #346ba9;">Material Handling</h3>
+              </div>
+              <div class="gtco-accordion-content" style="display: none;">
+                <div class="inner">
+                <ul class="sidebar-list">
+                 <li><a href="Belt-Conveyor.aspx">Idlers and Rollers</a></li>
+                 <li><a href="Belt-Conveyor-Pulleys.aspx">Belt Conveyor Pulleys & Frames</a></li>
+                 <li><a href="Bulk-Flow.aspx">Bulk Solid Flow </a></li>
+                 <li><a href="BeltPro.aspx">Splicing And Repair Materials</a></li>
+                </ul></div>
+              </div>
+            </div>
+                    <h3 class="sidebarpoint"><a href="Sonic-Horns.aspx">Sonic Horns</a></h3>                    
+                    <h3 class="sidebarpoint"><a href="Industrial-Fans.aspx">Industrial Fans</a></h3>
+                    
+                </div>
+              </div>
+            </div>
+            <div class="gtco-accordion active">
+              <div class="gtco-accordion-heading bb">
+                <div class="icon-1"><img src="images/arro-blue.png" /></div>
+                <h4 class="category-title">Electrical Product Range </h4>
+              </div>
+              <div class="gtco-accordion-content" style="display: block;">
+                <div class="inner">
+                <div class="gtco-accordion">
+              <div class="gtco-accordion-heading bb">
+                <div class="icon-1"><img src="images/arro-blue.png" /></div>
+                <h3 style="color: #346ba9;">Lighting Solutions</h3>
+              </div>
+              <div class="gtco-accordion-content" style="display: none;">
+                <div class="inner">
+                <ul class="sidebar-list">
+                  <li><a href="Luminaries.aspx">Luminaries</a></li>
+                    <li><a href="Luminaries-1.aspx">Street light Poles & High Mast</a></li>
+                 </ul> </div>
+              </div>
+            </div>
+            <h3 class="sidebarpoint"><a href="Thermal-Imager.aspx">Thermal Imaging</a></h3>
+                   
+                  
+                </div>
+              </div>
+            </div>
+
+            <div class="gtco-accordion active">
+              <div class="gtco-accordion-heading bb">
+                <div class="icon"><img src="images/arrow-withe.png" /></div>
+                <h4 class="category-title">Instrument Product Range </h4>
+              </div>
+              <div class="gtco-accordion-content" style="display: block;">
+                <div class="inner">
+                  <div class="gtco-accordion">
+              <div class="gtco-accordion-heading bb">
+                <div class="icon-1"><img src="images/arro-blue.png" /></div>
+                <h3 style="color: #346ba9;">Process Parameter Instruments</h3>
+              </div>
+              <div class="gtco-accordion-content" style="display: none;">
+                <div class="inner">
+                <ul class="sidebar-list">
+                  <li><a href="Flue_Gas.aspx">Flue Gas Analyzer</a></li>
+                    <li><a href="Pressure.aspx">Pressure</a></li>
+                    <li><a href="#!">Anemometer</a></li>
+                     <li><a href="Temperature1.aspx">Temperature </a></li>
+                     <li><a href="Humidity.aspx">Humidity</a></li>
+                    <li><a href="Data-Loggers.aspx">Data logger</a></li>                  
+                     <li><a href="Others.aspx">Measurement Instruments</a></li>
+               </ul> </div>
+              </div>
+            </div>
+             
+                     <h3 class="sidebarpoint"><a href="Electrical-Instruments.aspx">Electrical Instruments</a></h3>
+                    <h3 class="sidebarpoint"><a href="#">Environment & Safety Instruments</a></h3>
+                </div>
+              </div>
+
+            
+            </div>
+            <div class="gtco-accordion active">
+              <div class="gtco-accordion-heading bb">
+                <div class="icon"><img src="images/arrow-withe.png" /></div>
+                <h4 class="category-title">Steel Range</h4>
+              </div>
+              <div class="gtco-accordion-content" style="display: block;">
+                <div class="inner">
+                    <h3 class="sidebarpoint"><a href="TMT-Bars.aspx">TMT Bars</a></h3>
+                    <h3 class="sidebarpoint"><a href="Pipes.aspx">Pipes</a></h3>
+                    <h3 class="sidebarpoint"><a href="Structural-Steel.aspx">Structural Steel</a></h3>
+                    <h3 class="sidebarpoint"><a href="Pipe-Fittings.aspx">Pipe Fittings</a></h3>
+                   
+                </div>
+              </div>
+            </div>
+        
+        </div>
+         <div class="col-sm-8 col-md-8 col-lg-8 col-xs-12 responpadd mb0">        
+            <asp:ContentPlaceHolder id="ContentPlaceHolder2" runat="server">
+            <!-- Heading -->
+        </asp:ContentPlaceHolder>
+        </div>
+        </div>
+        </div>
+        </div>
+        </div>
+        
+
+    
+	
+
+	<div id="gtco-contact" class="topfooter">
+<div class="container">
+<div class="row">
+
+<!-- COMPANY INFO -->
+<div class="col-md-4 col-sm-12">
+<h3 class="footer-title" style="font-size:22px">Rupraj Technical Services</h3>
+
+<p><i class="fas fa-location-dot"></i>
+303-Aatish Annexe, Nr Samarpan Flats,<br />Opp K P Hostel, Gulbai Tekra,<br />Ahmedabad, Gujarat.</p>
+
+<p><i class="fas fa-phone"></i>+91 (079) 26401052, 9909964842</p>
+
+<p><i class="fas fa-envelope"></i><a href="mailto:sales@rupraj.com">sales@rupraj.com</a></p>
+
+<p><i class="fas fa-envelope"></i><a href="mailto:info@rupraj.com">info@rupraj.com</a></p>
+
+</div>
+
+<!-- PRODUCTS -->
+<div class="col-md-4 col-sm-12">
+<h3 class="footer-title">Our Products</h3>
+<ul class="footer-links">
+<li><a href="Filter-Bags-and-Bags-Cages.aspx">Mechanical Product Range</a></li>
+<li><a href="Luminaries.aspx">Electrical Product Range</a></li>
+<li><a href="Flue_Gas.aspx">Instrument Product Range</a></li>
+<li><a href="TMT-Bars.aspx">Steel Product Range</a></li>
+<li><a href="Technology_Partners.aspx">Technology Partners</a></li>
+<li><a href="Contact.aspx">Contact Us</a></li>
+</ul>
+
+</div>
+
+<!-- CONTACT FORM -->
+<div class="col-md-4 col-sm-12">
+<h3 class="footer-title">Quick Contact</h3>
+
+<asp:TextBox ID="txtname" runat="server" CssClass="footer-input" placeholder="Your Name"></asp:TextBox>
+<asp:RequiredFieldValidator ID="RequiredFieldValidator1" runat="server" ControlToValidate="txtname" ValidationGroup="1" ErrorMessage="*"></asp:RequiredFieldValidator>
+
+<asp:TextBox ID="txtemail" runat="server" CssClass="footer-input" placeholder="Your Email"></asp:TextBox>
+<asp:RequiredFieldValidator ID="RequiredFieldValidator2" runat="server" ControlToValidate="txtemail" ValidationGroup="1" ErrorMessage="*"></asp:RequiredFieldValidator>
+
+<asp:RegularExpressionValidator ID="RegularExpressionValidator2" runat="server" ValidationGroup="1" ControlToValidate="txtemail" ValidationExpression="\w+([-+.']\w+)*@\w+([-.]\w+)*\.\w+([-.]\w+)*" ErrorMessage="Valid email required"></asp:RegularExpressionValidator>
+
+<br />
+<asp:Button ID="Button1" runat="server" CssClass="footer-btn" ValidationGroup="1" Text="SEND ENQUIRY" OnClick="btnsend_Click" />
+</div>
+</div>
+
+<hr class="footer-divider">
+<div class="row">
+<div class="col-md-12">
+<p class="copyright text-center">© 2026 Rupraj Technical Services. All Rights Reserved.<br />Designed & Developed by
+<a href="http://bantechnologies.in/">BAN Technologies</a>
+</p>
+
+
+</div>
+</div>
+</div>
+</div>
+	</div>
+
+	<div class="gototop js-top">
+		<a href="#" class="js-gotop"><i class="icon-arrow-up"></i></a>
+	</div>
+<script type="text/javascript">
+
+    window.onscroll = function () { myFunction() };
+
+    var navbar = document.getElementById("navbar");
+    var sticky = navbar.offsetTop;
+
+    function myFunction() {
+        if (window.pageYOffset >= sticky) {
+            navbar.classList.add("navbar-fixed-top")
+        } else {
+            navbar.classList.remove("navbar-fixed-top");
+        }
+    } 
+
+</script>
+
+	<!-- jQuery -->
+	<script src="js/jquery.min.js" type="text/javascript"></script>
+	<!-- jQuery Easing -->
+	<script src="js/jquery.easing.1.3.js" type="text/javascript"></script>
+	<!-- Bootstrap -->
+	<script src="js/bootstrap.min.js" type="text/javascript"></script>
+	<!-- Waypoints -->
+	<script src="js/jquery.waypoints.min.js" type="text/javascript"></script>
+	<!-- Carousel -->
+	<script src="js/owl.carousel.min.js" type="text/javascript"></script>
+	<!-- countTo -->
+	<script src="js/jquery.countTo.js" type="text/javascript"></script>
+	<!-- Flexslider -->
+	<script src="js/jquery.flexslider-min.js" type="text/javascript"></script>
+	<!-- Magnific Popup -->
+	<script src="js/jquery.magnific-popup.min.js" type="text/javascript"></script>
+	<script src="js/magnific-popup-options.js" type="text/javascript"></script>
+	<!-- Main -->
+	<script src="js/main.js" type="text/javascript"></script>
+
+    <script type="text/javascript">
+        $('.navbar-toggle').click(function () {
+            $('#myNavbar').toggle();
+        });
+
+
+        $('.dropdown-toggle').click(function () {
+            $('.dropdown-menu').toggle();
+        });
+        $('.dropdown-toggle2').click(function () {
+            $('.dropdown-menu2').toggle();
+        });
+        $('.dropdown-toggle3').click(function () {
+            $('.dropdown-menu3').toggle();
+        });
+        $('.dropdown-toggle4').click(function () {
+            $('.dropdown-menu4').toggle();
+        });
+        $('.dropdown-toggle5').click(function () {
+            $('.dropdown-menu5').toggle();
+        });
+        $('.dropdown-toggle6').click(function () {
+            $('.dropdown-menu6').toggle();
+        });
+        $('.dropdown-toggle7').click(function () {
+            $('.dropdown-menu7').toggle();
+        });
+        $('.dropdown-toggle8').click(function () {
+            $('.dropdown-menu8').toggle();
+        });
+        $('.dropdown-toggle9').click(function () {
+            $('.dropdown-menu9').toggle();
+        });
+        $('.dropdown-toggle10').click(function () {
+            $('.dropdown-menu10').toggle();
+        });
+</script>
+    </form>
+</body>
+</html>
