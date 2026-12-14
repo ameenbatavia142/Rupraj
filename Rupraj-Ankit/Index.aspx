@@ -677,11 +677,11 @@ Since 1999, Rupraj Technical Services has been delivering innovative engineering
 Our focus on quality, performance and customer satisfaction has made us a trusted name in industrial products and services.</p>
 
 <ul>
-<li>✔ Air Pollution Control Systems</li>
+<li>✔ Mild Steel Product Range</li>
+<li>✔ Lighting Product Solutions</li>
+<li>✔ Air Pollution Cotrol Systems</li>
 <li>✔ Material Handling Solutions</li>
 <li>✔ Industrial Instrumentation</li>
-<li>✔ Electrical Product Solutions</li>
-<li>✔ Steel Product Range</li>
 </ul>
 
 </div>
