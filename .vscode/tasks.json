@@ -1,0 +1,13 @@
+{
+    // Terminal > Run Task... > "Start Rupraj website"
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Start Rupraj website",
+            "type": "shell",
+            "command": "powershell",
+            "args": ["-ExecutionPolicy", "Bypass", "-File", "${workspaceFolder}\\setup.ps1"],
+            "problemMatcher": []
+        }
+    ]
+}

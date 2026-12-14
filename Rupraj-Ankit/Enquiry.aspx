@@ -28,12 +28,13 @@
               <asp:TextBox ID="txtdesi" runat="server" CssClass="span3" placeholder="Designation"></asp:TextBox><br /><br />                       
          
          <asp:DropDownList ID="drop1" runat="server" CssClass="span3" 
-                DataSourceID="AccessDataSource1" DataTextField="Product_Name" 
+                DataSourceID="ProductsDataSource" DataTextField="Product_Name" 
                 DataValueField="Product_Name"> </asp:DropDownList>
-            <asp:AccessDataSource ID="AccessDataSource1" runat="server" 
-                DataFile="~/App_Data/Rupraj_Database.mdb" 
+            <asp:SqlDataSource ID="ProductsDataSource" runat="server" 
+                ConnectionString="<%$ ConnectionStrings:RuprajDatabase %>" 
+                ProviderName="<%$ ConnectionStrings:RuprajDatabase.ProviderName %>" 
                 SelectCommand="SELECT [Product Name] AS Product_Name FROM [Product_Master]">
-            </asp:AccessDataSource>
+            </asp:SqlDataSource>
             <br /><br />   
               <asp:TextBox ID="txtmessage" runat="server" CssClass="span3" placeholder="Your Message" TextMode="MultiLine" Height="120px"></asp:TextBox><br /><br />      
 

@@ -1,0 +1,11 @@
+# Secrets - never commit
+Rupraj-Ankit/App_Data/Mail.secret.config
+
+# Emails saved while testing locally
+Rupraj-Ankit/App_Data/SentEmails/
+
+# Local web server state / build output
+.iisexpress/
+Rupraj-Ankit/bin/
+Rupraj-Ankit/obj/
+*.log

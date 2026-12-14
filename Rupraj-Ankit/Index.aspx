@@ -27,7 +27,8 @@
 	<meta name="twitter:image" content="" />
 	<meta name="twitter:url" content="" />
 	<meta name="twitter:card" content="" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/v4-shims.min.css" />
 
     <style type="text/css">
         :root{
@@ -462,9 +463,6 @@ a{
     box-shadow:0 10px 25px rgba(15,76,129,.2);
 }
 </style>
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-<link rel="stylesheet" href="css/font-awesome.css" />
 	<!-- Animate.css -->
 	<link rel="stylesheet" href="css/animate.css" />
 	<!-- Icomoon Icon Fonts-->
@@ -483,8 +481,8 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
         <link rel="stylesheet" href="css/styles.css" />
 	<!-- Theme style  -->
 	<link rel="stylesheet" href="css/style.css" />
- <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js" type="text/javascript"></script>
-  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" type="text/javascript"></script>
+ <script src="js/jquery.min.js" type="text/javascript"></script>
+  <script src="js/bootstrap.min.js" type="text/javascript"></script>
 	<!-- Modernizr JS -->
 	<script src="js/modernizr-2.6.2.min.js" type="text/javascript"></script>
         <script src="js/script.js" type="text/javascript"></script>
@@ -880,12 +878,8 @@ We value and respect all our stakeholders, customers, suppliers, employees, and 
 
 </script>
 
-	<!-- jQuery -->
-	<script src="js/jquery.min.js" type="text/javascript"></script>
 	<!-- jQuery Easing -->
 	<script src="js/jquery.easing.1.3.js" type="text/javascript"></script>
-	<!-- Bootstrap -->
-	<script src="js/bootstrap.min.js" type="text/javascript"></script>
 	<!-- Waypoints -->
 	<script src="js/jquery.waypoints.min.js" type="text/javascript"></script>
 	<!-- Carousel -->
