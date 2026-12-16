@@ -15,7 +15,6 @@
     idlers, pulleys, belt conveyor vulcazing, bulk flow control products, sonic horns, expansion joints, dampers, pneumatic conveying systems, electrical products, liminaries, street light and polls,
     thermal imaging, power and control cables, distribution transformer, flue gas analyzer, pressure, anemoter, humidity, data loggers, belt safety switches, environment and safety instruments" />
 	<meta name="author" content="Rupraj Technical Services" />
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   	<!-- Facebook and Twitter integration -->
 	<meta property="og:title" content=""/>
@@ -29,440 +28,6 @@
 	<meta name="twitter:card" content="" />
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/v4-shims.min.css" />
-
-    <style type="text/css">
-        :root{
-    --primary:#0f4c81;
-    --secondary:#00b894;
-    --light:#f7f9fc;
-    --dark:#1f2937;
-}
-
-/* GLOBAL */
-html{
-    scroll-behavior:smooth;
-}
-
-body{
-    font-family:'Inter',sans-serif;
-    font-size:16px;
-    line-height:1.7;
-    color:#4b5563;
-    background:#fff;
-}
-
-h1,h2,h3,h4,h5,h6{
-    font-family:'Montserrat',sans-serif;
-    font-weight:700;
-    color:var(--dark);
-}
-
-a{
-    transition:.3s;
-}
-
-.section{
-    padding:90px 0;
-}
-
-.section-title{
-    text-align:center;
-    margin-bottom:70px;
-    position:relative;
-}
-
-
-
-.section-title span{
-    color:var(--secondary);
-}
-
-.section-title:after{
-    content:'';
-    width:70px;
-    height:4px;
-    background:var(--secondary);
-    display:block;
-    margin:15px auto 0;
-    border-radius:30px;
-}
-
-/* NAVBAR */
-.navbar{
-    background:#fff !important;
-    border:none !important;
-    box-shadow:0 5px 25px rgba(0,0,0,.08);
-    margin-bottom:0;
-}
-
-.navbar-brand img{
-    max-height:60px;
-}
-
-.navbar-nav>li>a{
-    color:var(--dark)!important;
-    font-weight:600;
-    font-size:15px;
-    padding-top:30px;
-    padding-bottom:30px;
-}
-
-.navbar-nav>li>a:hover{
-    color:var(--primary)!important;
-}
-
-/* HERO */
-.hero-section{
-    min-height:700px;
-    background:
-    linear-gradient(rgba(15,76,129,.75),rgba(15,76,129,.75)),
-    url('images/banner1.png');
-    background-size:cover;
-    background-position:center;
-    display:flex;
-    align-items:center;
-    color:#fff;
-}
-
-.hero-content{
-    max-width:850px;
-}
-
-.hero-content h1{
-    color:#fff;
-    font-size:64px;
-    line-height:1.1;
-    margin-bottom:25px;
-}
-
-.hero-content p{
-    color:#fff;
-    font-size:22px;
-    margin-bottom:35px;
-}
-
-.btn-main{
-    background:var(--secondary);
-    color:#fff;
-    padding:15px 35px;
-    border-radius:50px;
-    text-decoration:none;
-    display:inline-block;
-    font-weight:600;
-    margin-right:15px;
-}
-
-.btn-main:hover{
-    background:#019d7d;
-    color:#fff;
-    text-decoration:none;
-}
-
-.btn-outline{
-    border:2px solid #fff;
-    color:#fff;
-    padding:13px 35px;
-    border-radius:50px;
-    text-decoration:none;
-    display:inline-block;
-    font-weight:600;
-}
-
-.btn-outline:hover{
-    background:#fff;
-    color:var(--primary);
-    text-decoration:none;
-}
-
-/* STATS */
-.stats{
-    margin-top:-70px;
-    position:relative;
-    z-index:100;
-}
-
-.stat-box{
-    background:linear-gradient(
-    135deg,
-    var(--primary),
-    #1565c0
-    );
-
-    color:#fff;
-    padding:35px;
-    border-radius:20px;
-    text-align:center;
-    box-shadow:0 15px 35px rgba(15,76,129,.15);
-}
-
-.stat-box h2{
-    color:#fff;
-    font-size:42px;
-    margin-bottom:10px;
-}
-
-/* ABOUT */
-.about-image img{
-    width:100%;
-    border-radius:20px;
-    box-shadow:0 15px 40px rgba(0,0,0,.08);
-}
-
-.about-content h2{
-    margin-bottom:25px;
-}
-
-.about-content ul{
-    list-style:none;
-    padding:0;
-}
-
-.about-content li{
-    margin-bottom:15px;
-    font-size:17px;
-    font-weight:500;
-}
-
-/* CARDS */
-.feature-card{
-    background:#fff;
-    padding:40px 30px;
-    border-radius:20px;
-    text-align:center;
-    box-shadow:0 15px 40px rgba(15,76,129,.08);
-    transition:.35s;
-    margin-bottom:30px;
-    height:100%;
-}
-
-.feature-card:hover{
-    transform:translateY(-10px);
-    box-shadow:0 20px 50px rgba(15,76,129,.15);
-}
-
-.feature-card i{
-    font-size:48px;
-    color:var(--secondary);
-    margin-bottom:20px;
-}
-
-.feature-card h4{
-    margin-bottom:15px;
-}
-
-/* INDUSTRIES */
-.industry-box{
-    background:#fff;
-    padding:30px;
-    border-radius:15px;
-    text-align:center;
-    font-weight:600;
-    margin-bottom:25px;
-    box-shadow:0 8px 25px rgba(0,0,0,.06);
-    transition:.3s;
-}
-
-.industry-box:hover{
-    background:var(--primary);
-    color:#fff;
-    transform:translateY(-5px);
-}
-
-/* MISSION */
-.mission{
-    background:var(--primary);
-    color:#fff;
-    text-align:center;
-    padding:80px 20px;
-}
-
-.mission h2{
-    color:#fff; font-size:30px; 
-}
-
-.mission blockquote{
-    border:none;
-    font-size:25px;
-    max-width:1100px;
-    margin:auto;
-    color:#fff;
-}
-
-/* CLIENTS */
-.client-logo{
-    padding:25px;
-    background:#fff;
-    border-radius:15px;
-    box-shadow:0 8px 25px rgba(0,0,0,.05);
-    filter:grayscale(100%);
-    transition:.3s;
-}
-
-.client-logo:hover{
-    filter:none;
-    transform:scale(1.05);
-}
-
-/* CTA */
-.cta{
-    background:linear-gradient(
-    135deg,
-    var(--secondary),
-    #00a884
-    );
-
-    color:#fff;
-    text-align:center;
-    padding:100px 20px;
-}
-
-.cta h2{
-    color:#fff;
-    font-size:42px;
-}
-
-.cta p{
-    font-size:20px;
-}
-
-/* FOOTER */
-.topfooter{
-    background:#0f172a;
-    color:#ffffff;
-    padding:70px 0 30px;
-}
-
-.footer-title{
-    color:#ffffff;
-    font-size:18px;
-    font-weight:300;
-    margin-bottom:25px;
-    font-family:'Montserrat',sans-serif;
-}
-
-.footer-desc{
-    color:#cbd5e1;
-    margin-bottom:25px;
-    line-height:1.8;
-}
-
-.topfooter p{
-    color:#cbd5e1;
-    line-height:1.8;
-}
-
-.topfooter i{
-    color:#00b894;
-    width:25px;
-    margin-right:10px;
-}
-
-.topfooter a{
-    color:#cbd5e1;
-    transition:.3s;
-}
-
-.topfooter a:hover{
-    color:#00b894;
-    text-decoration:none;
-}
-
-.footer-links{
-    list-style:none;
-    padding:0;
-}
-
-.footer-links li{
-    margin-bottom:12px;
-}
-
-.footer-input{
-    width:100%;
-    padding:12px 15px;
-    border:none;
-    border-radius:8px;
-    margin-bottom:12px;
-    color:#333;
-}
-
-.footer-btn{
-    background:#00b894;
-    color:#fff;
-    border:none;
-    padding:12px 30px;
-    border-radius:8px;
-    font-weight:600;
-}
-
-.footer-btn:hover{
-    background:#009b7f;
-}
-
-.footer-divider{
-    border-color:rgba(255,255,255,.1);
-    margin-top:50px;
-}
-
-.row .copyright{
-    text-align:center !important;
-    width:100%;
-    margin:25px auto 0;
-    color:#94a3b8;
-    font-size:15px;
-    line-height:1.8;
-}
-
-.copyright a{
-    color:#00b894;
-}
-/* MOBILE */
-@media(max-width:768px){
-
-.hero-section{
-    min-height:auto;
-    padding:120px 0;
-}
-
-.hero-content h1{
-    font-size:38px;
-}
-
-.hero-content p{
-    font-size:18px;
-}
-
-.stats{
-    margin-top:30px;
-}
-
-.btn-main,
-.btn-outline{
-    width:100%;
-    margin-bottom:15px;
-    text-align:center;
-}
-
-.section-title h2{
-    font-family:'Montserrat',sans-serif;
-    font-size:42px;
-    font-weight:500; /* was 700 */
-    letter-spacing:0.5px;
-    color:#1f2937;
-}
-}
-.feature-card i{
-    width:90px;
-    height:90px;
-    line-height:90px;
-    font-size:34px;
-    color:#fff;
-    background:linear-gradient(135deg,#0f4c81,#00b894);
-    border-radius:50%;
-    display:inline-block;
-    margin-bottom:20px;
-    box-shadow:0 10px 25px rgba(15,76,129,.2);
-}
-</style>
 	<!-- Animate.css -->
 	<link rel="stylesheet" href="css/animate.css" />
 	<!-- Icomoon Icon Fonts-->
@@ -489,7 +54,9 @@ a{
         <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,500..700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+	<!-- Rupraj design system (load last) -->
+	<link rel="stylesheet" href="css/rupraj.css" />
 </head>
 <body>
     <form id="form1" runat="server">
@@ -601,24 +168,27 @@ a{
 </nav>
         
 
+<div class="rts">
 <!-- HERO -->
 <section class="hero-section">
 <div class="container">
 <div class="hero-content">
-<div style=" display:inline-block; background:rgba(255,255,255,.15); padding:10px 20px; border-radius:30px; margin-bottom:25px; font-weight:600;">
+<div class="hero-since">
 Trusted Industrial Partner Since 1999
 </div>
 <h1>Engineering Solutions for Modern Industries </h1>
 
 <p>Trusted partner for Air Pollution Control Systems, Material Handling Solutions, Industrial Instruments, Electrical Products and Steel Products since 1999.</p>
-<div style=" margin-bottom:35px; font-size:16px; font-weight:600;">
-✓ 25+ Years Experience &nbsp;&nbsp;&nbsp;
-✓ 1000+ Projects Delivered &nbsp;&nbsp;&nbsp;
-✓ PAN India Support
+<div class="hero-points">
+<span><i class="fas fa-check" aria-hidden="true"></i>25+ Years Experience</span>
+<span><i class="fas fa-check" aria-hidden="true"></i>1000+ Projects Delivered</span>
+<span><i class="fas fa-check" aria-hidden="true"></i>PAN India Support</span>
 </div>
+<div class="hero-actions">
 <a href="Contact.aspx" class="btn-main">Contact Us</a>
 <a href="Filter-Bags-and-Bags-Cages.aspx" class="btn-outline">Explore Our Products</a>
 <a href="Technology_Partners.aspx" class="btn-outline">Technology Partners</a>
+</div>
 </div>
 </div>
 </section>
@@ -626,30 +196,34 @@ Trusted Industrial Partner Since 1999
 <!-- STATS -->
 <section class="stats">
 <div class="container">
-<div class="row">
+<div class="row rts-row">
 <div class="col-md-3 col-sm-6">
 <div class="stat-box">
+<span class="stat-icon"><i class="fas fa-award" aria-hidden="true"></i></span>
 <h2>25+</h2>
 <p>Years Experience</p>
 </div>
 </div>
 
 <div class="col-md-3 col-sm-6">
-<div class="stat-box">
+<div class="stat-box stat-white">
+<span class="stat-icon"><i class="fas fa-clipboard-check" aria-hidden="true"></i></span>
 <h2>1000+</h2>
 <p>Projects Delivered</p>
 </div>
 </div>
 
 <div class="col-md-3 col-sm-6">
-<div class="stat-box">
+<div class="stat-box stat-blue">
+<span class="stat-icon"><i class="fas fa-users" aria-hidden="true"></i></span>
 <h2>500+</h2>
 <p>Customers Served</p>
 </div>
 </div>
 
 <div class="col-md-3 col-sm-6">
-<div class="stat-box">
+<div class="stat-box stat-orange">
+<span class="stat-icon"><i class="fas fa-industry" aria-hidden="true"></i></span>
 <h2>15+</h2>
 <p>Industries Served</p>
 </div>
@@ -661,72 +235,70 @@ Trusted Industrial Partner Since 1999
 <!-- ABOUT -->
 <section class="section">
 <div class="container">
-<div class="row">
-<div class="col-md-6 about-image"><img src="images/about.png" alt="About Us">
+<div class="row rts-row">
+<div class="col-md-6 about-image"><img src="images/redesign/about-refinery.jpg" alt="Process plant at sunset" width="549" height="400">
 </div>
 
 <div class="col-md-6 about-content">
-<div style="margin-bottom:0px; text-align:left; text-decoration:none">
-<h2>About <span style="color:#00a884">Rupraj Technical Services</span></h2>
-</div>
+<h2>About <span>Rupraj Technical Services</span></h2>
 
-<p style="text-align:justify">
+<p>
 Since 1999, Rupraj Technical Services has been delivering innovative engineering solutions to industries across India.
 Our focus on quality, performance and customer satisfaction has made us a trusted name in industrial products and services.</p>
 
-<ul>
-<li>✔ Mild Steel Product Range</li>
-<li>✔ Lighting Product Solutions</li>
-<li>✔ Air Pollution Cotrol Systems</li>
-<li>✔ Material Handling Solutions</li>
-<li>✔ Industrial Instrumentation</li>
-</ul>
+</div>
+</div>
 
-</div>
-</div>
+<ul class="about-products">
+<li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 8h30v8H28v16h11v8H9v-8h11V16H9z"/><path class="accent" d="M15 12h18M15 36h18"/></svg>Mild Steel Product Range</li>
+<li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 42h12M16 42V13c0-5 4-8 9-8h6"/><path d="M27 5h14l3 8H27z"/><path class="accent" d="M30 19l-3 8M36 19v9M42 19l3 8"/></svg>Lighting Product Solutions</li>
+<li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 10h26v18l-9 11h-8L8 28z"/><path d="M21 39v5M34 15h8V6"/><path class="accent" d="M15 16v10M21 16v10M27 16v10"/></svg>Air Pollution Cotrol Systems</li>
+<li><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="27" width="40" height="13" rx="6.5"/><path d="M11 33.5h.01M24 33.5h.01M37 33.5h.01" stroke-width="5"/><path class="accent" d="M12 27V15h11v12M27 27v-8h9v8"/></svg>Material Handling Solutions</li>
+<li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="22" r="17"/><path d="M19 38v6h10v-6M12 22h3M24 10v3M33 22h3M15.500 13.500l2 2"/><path class="accent" d="M24 22l7-8"/></svg>Industrial Instrumentation</li>
+</ul>
 </div>
 </section>
 
 <!-- WHY US -->
-<section class="section" style="background:#f7f9fc;">
+<section class="section bg-mist">
 <div class="container">
 <div class="section-title">
 <h2>Why <span>Choose Us</span></h2>
 </div>
 
-<div class="row">
+<div class="row rts-row">
 <div class="col-md-4 col-sm-6">
-<div class="feature-card"><i class="fas fa-gears"></i><h4>25+ Years Experience</h4>
+<div class="feature-card rts-card"><span class="rts-icon"><i class="fas fa-gears" aria-hidden="true"></i></span><h4>25+ Years Experience</h4>
 <p>Trusted expertise built over decades.</p>
 </div>
 </div>
 
 <div class="col-md-4 col-sm-6">
-<div class="feature-card"><i class="fas fa-chart-line"></i><h4>Performance Driven</h4>
+<div class="feature-card rts-card"><span class="rts-icon"><i class="fas fa-chart-line" aria-hidden="true"></i></span><h4>Performance Driven</h4>
 <p>Reliable and efficient industrial solutions.</p>
 </div>
 </div>
 
 <div class="col-md-4 col-sm-6">
-<div class="feature-card"><i class="fas fa-users"></i><h4>Customer Focused</h4>
+<div class="feature-card rts-card"><span class="rts-icon"><i class="fas fa-users" aria-hidden="true"></i></span><h4>Customer Focused</h4>
 <p>Tailored solutions for every client.</p>
 </div>
 </div>
 
 <div class="col-md-4 col-sm-6">
-<div class="feature-card"><i class="fas fa-screwdriver-wrench"></i><h4>Technical Expertise</h4>
+<div class="feature-card rts-card"><span class="rts-icon"><i class="fas fa-screwdriver-wrench" aria-hidden="true"></i></span><h4>Technical Expertise</h4>
 <p>Strong engineering knowledge & support.</p>
 </div>
 </div>
 
 <div class="col-md-4 col-sm-6">
-<div class="feature-card"><i class="fas fa-shield-halved"></i><h4>Quality Assurance</h4>
+<div class="feature-card rts-card"><span class="rts-icon"><i class="fas fa-shield-halved" aria-hidden="true"></i></span><h4>Quality Assurance</h4>
 <p>High standards and tested performance.</p>
 </div>
 </div>
 
 <div class="col-md-4 col-sm-6">
-<div class="feature-card"><i class="fas fa-handshake"></i><h4>Trusted Partnerships</h4>
+<div class="feature-card rts-card"><span class="rts-icon"><i class="fas fa-handshake" aria-hidden="true"></i></span><h4>Trusted Partnerships</h4>
 <p>Long-term customer relationships.</p>
 </div>
 </div>
@@ -740,11 +312,12 @@ Our focus on quality, performance and customer satisfaction has made us a truste
 <div class="section-title">
 <h2>Our <span>Mission</span></h2>
 </div>
-<blockquote>Rupraj Technical Services is a solution provider committed to delivering high-quality and reliable products that enable our customers to enhance productivity and maximize their investments.
-<br />
-We value and respect all our stakeholders, customers, suppliers, employees, and the community.</blockquote>
+<blockquote>
+<p>Rupraj Technical Services is a solution provider committed to delivering high-quality and reliable products that enable our customers to enhance productivity and maximize their investments.</p>
+<p>We value and respect all our stakeholders, customers, suppliers, employees, and the community.</p>
+</blockquote>
 
-<p>Late Mr. Narendra Rupani</p>
+<p class="mission-by">Late Mr. Narendra Rupani</p>
 </div>
 </section>
 
@@ -755,29 +328,29 @@ We value and respect all our stakeholders, customers, suppliers, employees, and 
 <h2>Our <span>Clients</span></h2>
 </div>
 
-<div class="row text-center">
+<div class="row client-grid">
 <div class="col-md-2 col-sm-4">
-<img src="images/Clients_logo1.png" class="img-responsive client-logo">
+<img src="images/Clients_logo1.png" class="client-logo" alt="ACC Limited" width="194" height="90" loading="lazy">
 </div>
 
 <div class="col-md-2 col-sm-4">
-<img src="images/Clients_logo2.png" class="img-responsive client-logo">
+<img src="images/Clients_logo2.png" class="client-logo" alt="Adani" width="194" height="90" loading="lazy">
 </div>
 
 <div class="col-md-2 col-sm-4">
-<img src="images/Clients_logo3.png" class="img-responsive client-logo">
+<img src="images/Clients_logo3.png" class="client-logo" alt="Aditya Birla Group" width="194" height="90" loading="lazy">
 </div>
 
 <div class="col-md-2 col-sm-4">
-<img src="images/Clients_logo5.png" class="img-responsive client-logo">
+<img src="images/Clients_logo5.png" class="client-logo" alt="Hathi Cement" width="194" height="90" loading="lazy">
 </div>
 
 <div class="col-md-2 col-sm-4">
-<img src="images/Clients_logo7.png" class="img-responsive client-logo">
+<img src="images/Clients_logo7.png" class="client-logo" alt="Nirma" width="194" height="90" loading="lazy">
 </div>
 
 <div class="col-md-2 col-sm-4">
-<img src="images/Clients_logo10.png" class="img-responsive client-logo">
+<img src="images/Clients_logo10.png" class="client-logo" alt="Welspun" width="194" height="90" loading="lazy">
 </div>
 
 </div>
@@ -788,20 +361,23 @@ We value and respect all our stakeholders, customers, suppliers, employees, and 
 <!-- CTA -->
 <section class="cta">
 <div class="container">
+<div class="cta-panel">
 <h2>Looking for Reliable Industrial Solutions?</h2>
-<p>Get in touch with our experts today.</p><br />
-<a href="Contact.aspx" class="btn-outline">Request a Quote</a>
+<p>Get in touch with our experts today.</p>
+<a href="Contact.aspx" class="btn-main">Request a Quote</a>
+</div>
 </div>
 
 </section>
+</div>
 
 <div id="gtco-contact" class="topfooter">
 <div class="container">
-<div class="row">
+<div class="row footer-cols">
 
 <!-- COMPANY INFO -->
 <div class="col-md-4 col-sm-12">
-<h3 class="footer-title" style="font-size:22px">Rupraj Technical Services</h3>
+<h3 class="footer-title">Rupraj Technical Services</h3>
 
 <p><i class="fas fa-location-dot"></i>
 303-Aatish Annexe, Nr Samarpan Flats,<br />Opp K P Hostel, Gulbai Tekra,<br />Ahmedabad, Gujarat.</p>
@@ -829,7 +405,7 @@ We value and respect all our stakeholders, customers, suppliers, employees, and 
 </div>
 
 <!-- CONTACT FORM -->
-<div class="col-md-4 col-sm-12">
+<div class="col-md-4 col-sm-12 footer-form">
 <h3 class="footer-title">Quick Contact</h3>
 
 <asp:TextBox ID="txtname" runat="server" CssClass="footer-input" placeholder="Your Name"></asp:TextBox>

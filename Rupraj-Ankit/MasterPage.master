@@ -130,97 +130,6 @@ li.dropbtn:hover .dropdown-content {
     z-index: 3;
 }
 
-/* FOOTER */
-.topfooter{
-    background:#0f172a;
-    color:#ffffff;
-    padding:70px 0 30px;
-}
-
-.footer-title{
-    color:#ffffff;
-    font-size:18px;
-    font-weight:300;
-    margin-bottom:25px;
-    font-family:'Montserrat',sans-serif;
-}
-
-.footer-desc{
-    color:#cbd5e1;
-    margin-bottom:25px;
-    line-height:1.8;
-}
-
-.topfooter p{
-    color:#cbd5e1;
-    line-height:1.8;
-}
-
-.topfooter i{
-    color:#00b894;
-    width:25px;
-    margin-right:10px;
-}
-
-.topfooter a{
-    color:#cbd5e1;
-    transition:.3s;
-}
-
-.topfooter a:hover{
-    color:#00b894;
-    text-decoration:none;
-}
-
-.footer-links{
-    list-style:none;
-    padding:0;
-}
-
-.footer-links li{
-    margin-bottom:12px;
-}
-
-.footer-input{
-    width:100%;
-    padding:12px 15px;
-    border:none;
-    border-radius:8px;
-    margin-bottom:12px;
-    color:#333;
-}
-
-.footer-btn{
-    background:#00b894;
-    color:#fff;
-    border:none;
-    padding:12px 30px;
-    border-radius:8px;
-    font-weight:600;
-}
-
-.footer-btn:hover{
-    background:#009b7f;
-}
-
-.footer-divider{
-    border-color:rgba(255,255,255,.1);
-    margin-top:50px;
-}
-
-.row .copyright{
-    text-align:center !important;
-    width:100%;
-    margin:25px auto 0;
-    color:#94a3b8;
-    font-size:15px;
-    line-height:1.8;
-}
-
-.copyright a{
-    color:#00b894;
-}
-
 
 </style>
 
@@ -250,7 +159,9 @@ li.dropbtn:hover .dropdown-content {
         <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,500..700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+	<!-- Rupraj design system (load last) -->
+	<link rel="stylesheet" href="css/rupraj.css" />
 
     <asp:ContentPlaceHolder id="head" runat="server">
     </asp:ContentPlaceHolder>
@@ -361,6 +272,17 @@ li.dropbtn:hover .dropdown-content {
     </div>
   </div>
 </nav>
+    <script type="text/javascript">
+        // Underline the menu item of the page being viewed
+        (function () {
+            var page = window.location.pathname.split('/').pop().toLowerCase();
+            $('#myNavbar .navbar-nav > li').removeClass('active').filter(function () {
+                return $(this).find('a').filter(function () {
+                    return ($(this).attr('href') || '').toLowerCase() === page;
+                }).length > 0;
+            }).addClass('active');
+        })();
+    </script>
     <div>
         <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
         
@@ -370,11 +292,11 @@ li.dropbtn:hover .dropdown-content {
 
 	<div id="gtco-contact" class="topfooter">
 <div class="container">
-<div class="row">
+<div class="row footer-cols">
 
 <!-- COMPANY INFO -->
 <div class="col-md-4 col-sm-12">
-<h3 class="footer-title" style="font-size:22px">Rupraj Technical Services</h3>
+<h3 class="footer-title">Rupraj Technical Services</h3>
 
 <p><i class="fas fa-location-dot"></i>
 303-Aatish Annexe, Nr Samarpan Flats,<br />Opp K P Hostel, Gulbai Tekra,<br />Ahmedabad, Gujarat.</p>
@@ -402,7 +324,7 @@ li.dropbtn:hover .dropdown-content {
 </div>
 
 <!-- CONTACT FORM -->
-<div class="col-md-4 col-sm-12">
+<div class="col-md-4 col-sm-12 footer-form">
 <h3 class="footer-title">Quick Contact</h3>
 
 <asp:TextBox ID="txtname" runat="server" CssClass="footer-input" placeholder="Your Name"></asp:TextBox>
@@ -468,7 +390,7 @@ li.dropbtn:hover .dropdown-content {
 	<script src="js/main.js" type="text/javascript"></script>
 
     <script type="text/javascript">
-        $('.navbar-toggle').click(function () {
+    $('.navbar-toggle').click(function () {
             $('#myNavbar').toggle();
         });
 
