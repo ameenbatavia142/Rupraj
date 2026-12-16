@@ -9,7 +9,9 @@
   Details   : see SETUP.md
 #>
 param(
-    [int]$Port = 8080
+    [int]$Port = 8080,
+    # Website folder to open: 'Rupraj-Ankit' (current site), 'Design-1' or 'Design-2'.
+    [string]$Site = 'Rupraj-Ankit'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -17,7 +19,7 @@ $ProgressPreference    = 'SilentlyContinue'   # makes downloads much faster in W
 [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor [Net.SecurityProtocolType]::Tls12
 
 $RepoRoot   = $PSScriptRoot
-$SiteFolder = Join-Path $RepoRoot 'Rupraj-Ankit'
+$SiteFolder = Join-Path $RepoRoot $Site
 $Database   = Join-Path $SiteFolder 'App_Data\Rupraj_Database.mdb'
 $Downloads  = Join-Path $env:TEMP 'rupraj-setup'
 
@@ -184,5 +186,5 @@ Write-Host ''
 Write-Host "  The website is running at $url" -ForegroundColor Green
 Write-Host '  - Edit files in VS Code, save, then refresh Chrome (F5) to see the change.'
 Write-Host '  - To STOP the website: close the "IIS Express" window (or press Q in it).'
-Write-Host '  - Emails from the site forms are saved in Rupraj-Ankit\App_Data\SentEmails (not sent).'
+Write-Host "  - Emails from the site forms are saved in $Site\App_Data\SentEmails (not sent)."
 Write-Host ''
