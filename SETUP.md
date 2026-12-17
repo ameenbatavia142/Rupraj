@@ -43,11 +43,22 @@ Rupraj-Ankit\App_Data\SentEmails\
 
 Double-click a `.eml` file to open it in Outlook or Mail and check what would have been sent.
 
-**To send real emails** (only when the site goes live):
+Both forms (the footer **Quick Contact** on every page and the **Enquiry** page) email **info@rupraj.com** (`Mail.To` in `web.config`). The visitor's address is set as "Reply-To", so pressing Reply answers the visitor.
+
+**To send real emails** (on the live website):
 
 1. Copy `Rupraj-Ankit\App_Data\Mail.secret.config.example` to `Mail.secret.config` in the same folder.
-2. Fill in the Gmail address and a Google **App Password**. A normal Gmail password does not work. To create one, go to Google Account → Security → 2-Step Verification → App passwords.
-3. `Mail.secret.config` is never uploaded to GitHub (it is listed in `.gitignore`), so the password stays on your computer.
+2. Fill in the Gmail / Google Workspace address that sends the emails and a Google **App Password**. A normal Gmail password does not work. To create one, go to Google Account → Security → 2-Step Verification → App passwords.
+3. Upload `Mail.secret.config` to the `App_Data` folder on the hosting account. It is never uploaded to GitHub (it is listed in `.gitignore`), and `App_Data` is never shown to visitors.
+
+The live website sends real emails automatically; on your laptop (localhost) they are still saved to `App_Data\SentEmails`.
+If sending fails, visitors see a polite message and the reason is written to `App_Data\Logs\errors.log`.
+
+## Security settings (live website)
+
+- `web.config` adds browser security headers, hides server version details, blocks source/backup files and shows `Error.html` instead of error details.
+- `Global.asax` sends `http://` visitors to `https://` and turns on HSTS, **only on the live website**. If the hosting account has no SSL certificate yet, set `Security.ForceHttps` to `false` in `web.config` until it does.
+- Both forms have a hidden spam trap and allow at most 5 sends per visitor every 10 minutes (`App_Code\FormGuard.cs`).
 
 ## What was changed in the project (December 2026)
 

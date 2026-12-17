@@ -12,9 +12,11 @@ using System.Web;
 /// Passwords must NOT be put in web.config: put them in
 /// App_Data\Mail.secret.config (not committed to git). See SETUP.md.
 ///
-///   Mail.Mode = "Folder" (default) -> emails are saved as .eml files in
-///                                     App_Data\SentEmails (for local testing)
-///   Mail.Mode = "Smtp"             -> emails are really sent via SMTP
+///   Mail.Mode = "Auto" (default) -> "Folder" when the site is opened on this computer
+///                                   (localhost), "Smtp" on the live website
+///   Mail.Mode = "Folder"         -> emails are saved as .eml files in
+///                                   App_Data\SentEmails (for local testing)
+///   Mail.Mode = "Smtp"           -> emails are really sent via SMTP
 /// </summary>
 public static class MailHelper
 {
@@ -49,11 +51,21 @@ public static class MailHelper
     public static void Send(string subject, string htmlBody, string replyTo)
     {
         string smtpUser = Setting("Mail.SmtpUser", "");
+        string smtpPassword = Setting("Mail.SmtpPassword", "");
+
+        string mode = Setting("Mail.Mode", "Auto");
+        bool useSmtp = string.Equals(mode, "Smtp", StringComparison.OrdinalIgnoreCase)
+            || (string.Equals(mode, "Auto", StringComparison.OrdinalIgnoreCase) && !HttpContext.Current.Request.IsLocal);
+
+        if (useSmtp && (smtpUser.Length == 0 || smtpPassword.Length == 0))
+            throw new InvalidOperationException(
+                "Email is not set up: Mail.SmtpUser / Mail.SmtpPassword are missing. " +
+                "Create App_Data\\Mail.secret.config from Mail.secret.config.example (see SETUP.md).");
 
         using (var message = new MailMessage())
         {
-            message.From = new MailAddress(Setting("Mail.From", smtpUser.Length > 0 ? smtpUser : "website@localhost"));
-            message.To.Add(Setting("Mail.To", "sales@rupraj.com"));
+            message.From = new MailAddress(Setting("Mail.From", smtpUser.Length > 0 ? smtpUser : "website@localhost"), "Rupraj Website");
+            message.To.Add(Setting("Mail.To", "info@rupraj.com"));
             if (!string.IsNullOrWhiteSpace(replyTo))
             {
                 try { message.ReplyToList.Add(new MailAddress(replyTo.Trim())); }
@@ -66,14 +78,15 @@ public static class MailHelper
 
             using (var smtp = new SmtpClient())
             {
-                if (string.Equals(Setting("Mail.Mode", "Folder"), "Smtp", StringComparison.OrdinalIgnoreCase))
+                if (useSmtp)
                 {
                     smtp.DeliveryMethod = SmtpDeliveryMethod.Network;
                     smtp.Host = Setting("Mail.SmtpHost", "smtp.gmail.com");
                     smtp.Port = int.Parse(Setting("Mail.SmtpPort", "587"));
                     smtp.EnableSsl = true;
+                    smtp.Timeout = 20000;   // 20 seconds, so a slow mail server can't hang the page
                     smtp.UseDefaultCredentials = false;
-                    smtp.Credentials = new NetworkCredential(smtpUser, Setting("Mail.SmtpPassword", ""));
+                    smtp.Credentials = new NetworkCredential(smtpUser, smtpPassword);
                 }
                 else
                 {

@@ -2,7 +2,7 @@
  * Used by Index.aspx and by every page on MasterPage.master (header + footer).
  *
  *  1. Tokens               7. Home: figures, about, mission, clients
- *  2. Top bar              8. About: mission/vision, leadership, journey
+ *  2. (top bar removed)   8. About: mission/vision, leadership, journey
  *  3. Navigation           9. Contact
  *  4. Page base           10. Call-to-action panel
  *  5. Card and buttons    11. Footer
@@ -43,28 +43,6 @@
 }
 
 html,body{overflow-x:clip;}
-
-/* ---------- 2. Top bar ---------- */
-#page > .top{background:var(--rts-blue-deep);padding:10px 0;}
-#page > .top .container{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:20px;
-}
-#page > .top .container:before,
-#page > .top .container:after{display:none;}
-#page > .top .top-text{
-  display:inline-flex;
-  align-items:center;
-  gap:10px;
-  float:none;
-  width:auto;
-  margin:0;
-  font:400 14px/22px var(--rts-body);
-  color:var(--rts-white);
-}
-#page > .top .top-text a:hover{text-decoration:underline;text-underline-offset:3px;}
 
 /* ---------- 3. Navigation ---------- */
 #navbar{
@@ -266,8 +244,7 @@ html,body{overflow-x:clip;}
 #navbar a:focus-visible,
 #navbar button:focus-visible,
 #gtco-contact a:focus-visible,
-#gtco-contact input:focus-visible,
-#page > .top a:focus-visible{outline:3px solid var(--rts-orange);outline-offset:3px;}
+#gtco-contact input:focus-visible{outline:3px solid var(--rts-orange);outline-offset:3px;}
 
 /* ---------- 5. Reusable card and buttons ---------- */
 /* One card for Mission, Vision, Journey, Why Choose Us, Leadership and Contact.
@@ -859,6 +836,24 @@ html,body{overflow-x:clip;}
 }
 #gtco-contact .footer-btn:hover{background:var(--rts-orange-soft);}
 #gtco-contact .footer-btn:active{transform:translateY(1px);}
+#gtco-contact .footer-form > span.footer-status{   /* "Thank you" / error message after sending */
+  margin:14px 0 0;
+  padding:12px 16px;
+  border-radius:var(--rts-radius-sm);
+  background:rgba(255,255,255,.08);
+  color:var(--rts-white) !important;
+  font-size:16px;
+  line-height:24px;
+}
+#gtco-contact .footer-form > span.footer-status-error{color:var(--rts-orange-soft) !important;}
+
+/* "Thank you" / error message on the Enquiry page */
+.form-status{display:block;margin:16px 0 0;padding:12px 16px;border-radius:var(--rts-radius-sm);
+  background:var(--rts-mist,#F3F7FB);color:var(--rts-blue-ink);font-size:16px;line-height:24px;}
+.form-status-error{color:#B3261E;}
+
+/* Spam trap field (footer and Enquiry forms): moved off screen, never shown to people. */
+.hp-field{position:absolute !important;left:-10000px !important;top:auto;width:1px;height:1px;overflow:hidden;}
 #gtco-contact .footer-divider{margin:52px 0 24px;border:0;border-top:1px solid var(--rts-line-dark);}
 #gtco-contact .copyright{margin:0;font-size:15px;line-height:1.7;text-align:center;}
 #gtco-contact .copyright a{color:var(--rts-orange-soft);}

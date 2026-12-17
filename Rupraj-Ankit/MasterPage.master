@@ -63,12 +63,6 @@
     <div class="gtco-loader"></div>
 	
 	<div id="page">
-       <div class="container-fluid top">
-    <div class="container">
-       <span class="text-left top-text"><img src="images/phonew.png" alt="Phone" />+91 (079) 26401052, 40021052</span>
-      <span class="text-right top-text right"><img src="images/emailw.png" alt="Email" /><a href="mailto:sales@rupraj.com" style="color:#fff"> sales@rupraj.com</a></span>
-    </div>
-    </div> 
 	<nav class="navbar navbar-inverse" id="navbar">
   <div class="container">
     <div class="navbar-header">
@@ -219,16 +213,23 @@
 <div class="col-md-4 col-sm-12 footer-form">
 <h3 class="footer-title">Quick Contact</h3>
 
-<asp:TextBox ID="txtname" runat="server" CssClass="footer-input" placeholder="Your Name"></asp:TextBox>
+<asp:TextBox ID="txtname" runat="server" CssClass="footer-input" placeholder="Your Name" MaxLength="100"></asp:TextBox>
 <asp:RequiredFieldValidator ID="reqname" runat="server" ControlToValidate="txtname" ValidationGroup="1" ErrorMessage="*"></asp:RequiredFieldValidator>
 
-<asp:TextBox ID="txtemail" runat="server" CssClass="footer-input" placeholder="Your Email"></asp:TextBox>
+<asp:TextBox ID="txtemail" runat="server" CssClass="footer-input" placeholder="Your Email" TextMode="Email" MaxLength="254"></asp:TextBox>
 <asp:RequiredFieldValidator ID="reqemail" runat="server" ControlToValidate="txtemail" ValidationGroup="1" ErrorMessage="*"></asp:RequiredFieldValidator>
 
 <asp:RegularExpressionValidator ID="RegularExpressionValidator1" runat="server" ValidationGroup="1" ControlToValidate="txtemail" ValidationExpression="\w+([-+.']\w+)*@\w+([-.]\w+)*\.\w+([-.]\w+)*" ErrorMessage="Valid email required"></asp:RegularExpressionValidator>
 
+<%-- Spam trap: hidden from people, bots fill it in. Leave it empty. --%>
+<div class="hp-field" aria-hidden="true">
+<label for="<%= txtwebsite.ClientID %>">Leave this field empty</label>
+<asp:TextBox ID="txtwebsite" runat="server" TabIndex="-1" autocomplete="off"></asp:TextBox>
+</div>
+
 <br />
 <asp:Button ID="btnsend" runat="server" CssClass="footer-btn" ValidationGroup="1" Text="SEND ENQUIRY" OnClick="btnsend_Click" />
+<asp:Label ID="lblstatus" runat="server" CssClass="footer-status" role="status" Visible="false"></asp:Label>
 </div>
 </div>
 

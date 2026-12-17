@@ -9,3 +9,6 @@
 */bin/
 */obj/
 *.log
+
+# Error log written by the website (FormGuard.LogError)
+*/App_Data/Logs/
