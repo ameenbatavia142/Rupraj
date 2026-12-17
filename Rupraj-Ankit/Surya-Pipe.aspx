@@ -1,17 +1,21 @@
 ﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Surya-Pipe.aspx.cs" Inherits="_Default" %>
 
-<asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
+<asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>
-<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" Runat="Server">
-<div class="col-md-12 text-center heding">
-        <h1 class="h2 text-center title-text">Surya Pipe</h1> 
+<asp:Content ID="Content2" ContentPlaceHolderID="ProductHero" Runat="Server">
+<section class="aboutHero productHero">
+    <div class="container">
+        <div class="heroText">
+            <h1>Surya Pipe</h1>
         </div>
+    </div>
+</section>
 </asp:Content>
-<asp:Content ID="Content3" ContentPlaceHolderID="ContentPlaceHolder2" Runat="Server">
+<asp:Content ID="Content3" ContentPlaceHolderID="ProductBody" Runat="Server">
 
 <h3 class="product-title-text">Surya Pipe</h3> <br />
 <asp:Image ID="img1" runat="server" ImageUrl="~/images/Surya2.jpg" AlternateText="Belt Conveyor Idlers & Pulleys" class="img-responsive" /><br />
- <p class="product-text" style="text-align:justify">The Indian steel pipes and lighting industry has been growing by leaps and bounds, both in terms of quantity and quality. This growth is due to the burgeoning demand in industries like Real Estate, Agriculture and Oil & Gas. Further, leading at the fore front of this growth is the name of Surya Global Steel Tube Pvt. Ltd.
+ <p class="product-text">The Indian steel pipes and lighting industry has been growing by leaps and bounds, both in terms of quantity and quality. This growth is due to the burgeoning demand in industries like Real Estate, Agriculture and Oil & Gas. Further, leading at the fore front of this growth is the name of Surya Global Steel Tube Pvt. Ltd.
  <br /><br />
  Surya is one of the largest players in the industry and has been able to create this behemoth corporate brand by practicing quality assurance at every stage from manufacturing, to delivery and fitting. With a distributor network of over 25,000 distributors, group turnover of more than ₹4000 crore ($600 million) and their products being exported to 50 countries, Surya’s name is today synonymous to market leadership and quality assurance. 
  <br /><br />

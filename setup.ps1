@@ -10,7 +10,7 @@
 #>
 param(
     [int]$Port = 8080,
-    # Website folder to open: 'Rupraj-Ankit' (current site), 'Design-1' or 'Design-2'.
+    # Website folder to open (the site lives in 'Rupraj-Ankit').
     [string]$Site = 'Rupraj-Ankit'
 )
 

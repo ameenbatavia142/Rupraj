@@ -14,10 +14,10 @@
 
 /* ---------- 1. Banner ---------- */
 .rts .productHero{
-  height:250px;
+  height:210px;
   background-position:center,center 62%;
 }
-.rts .productHero .heroText h1{font-size:clamp(28px,3.4vw,46px);}
+.rts .productHero .heroText h1{font-size:clamp(26px,3vw,38px);}
 
 /* ---------- 2. Inner page sections ---------- */
 .rts .gtco-section{padding:72px 0;}
@@ -115,6 +115,9 @@
 .rts .product-sidebar > .gtco-accordion > .gtco-accordion-heading .icon-1 img{width:18px;filter:brightness(0) invert(1);}
 .rts .product-shell .gtco-accordion > .gtco-accordion-content{padding:14px;background:var(--rts-white);border-top:0;}
 
+.rts .product-sidebar > .gtco-accordion > .gtco-accordion-heading .icon i{transition:transform .25s var(--rts-ease);}
+.rts .product-sidebar > .gtco-accordion.active > .gtco-accordion-heading .icon i{transform:rotate(90deg);}
+
 /* Sub-group title */
 .rts .product-shell .gtco-accordion-content .gtco-accordion{margin:0 0 8px;border:0;box-shadow:none;}
 .rts .product-shell .gtco-accordion-content .gtco-accordion-heading{
@@ -206,7 +209,6 @@
   line-height:1.7;
   font-weight:400;
   color:var(--rts-text);
-  text-align:left;
 }
 .rts p.product-text{margin:0 0 16px;}
 .rts .product-text b,
@@ -249,8 +251,26 @@
 .rts .product-shell .sidebar-list li a:hover,
 .rts .product-shell h3.sidebarpoint a:hover{color:var(--rts-blue-2-ink);}
 
-/* Images: never wider than their column */
+/* Images: never wider than their column, never stretched or upscaled */
 .rts .product-shell img{max-width:100%;height:auto;}
+
+/* Photos in the content column share one presentation: centred, framed, the whole
+   picture visible (contain), and capped in height so no page opens with a poster-sized
+   photo. width:auto keeps the file's own aspect ratio and sharpness. The image
+   containers further down (cards, galleries, tables) reset the frame. */
+.rts .product-main img{
+  display:block;
+  width:auto;
+  max-width:100%;
+  height:auto;
+  max-height:340px;
+  margin:22px auto;
+  padding:14px;
+  object-fit:contain;
+  background:var(--rts-white);
+  border:1px solid var(--rts-line);
+  border-radius:var(--rts-radius);
+}
 
 /* Tables */
 .rts .product-table{
@@ -322,11 +342,16 @@
 .rts .product-image-table td{width:33.33%;text-align:center;vertical-align:top;}
 .rts .product-image-table img{display:block;width:100%;max-width:180px;height:180px;margin:0 auto;object-fit:contain;}
 .rts .product-image-table p{margin-top:10px;font:600 15px/1.5 var(--rts-display);color:var(--rts-blue);}
+.rts .product-item img,
+.rts .product-images img,
+.rts .product-image-table img,
+.rts .product-card .product-image img,
+.rts .thermal-card img{padding:0;border:0;border-radius:0;background:none;max-height:none;}
 
 .rts .product-card{display:flex;align-items:center;justify-content:space-between;gap:40px;margin:40px 0;}
 .rts .product-card.reverse{flex-direction:row-reverse;}
 .rts .product-card .product-image{flex:0 0 20%;display:flex;justify-content:center;align-items:center;}
-.rts .product-card .product-image img{display:block;width:100%;max-width:220px;height:auto;}
+.rts .product-card .product-image img{display:block;width:100%;max-width:220px;height:auto;margin:0;}
 .rts .product-card .product-content{flex:0 0 70%;}
 .rts .product-content p{margin:0 0 15px;font-size:17px;line-height:1.7;color:var(--rts-text);}
 
@@ -463,11 +488,10 @@
   .rts .product-card.reverse{flex-direction:column;text-align:center;gap:20px;margin:30px 0;}
   .rts .product-card .product-image,
   .rts .product-card .product-content{flex:0 0 100%;width:100%;}
-  .rts .product-content p{text-align:left;}
   .rts .product-shell{padding:44px 0 56px;}
 }
 @media (max-width:767px){
-  .rts .productHero{height:200px;}
+  .rts .productHero{height:170px;}
   .rts .gtco-section{padding:48px 0;}
   .rts .title-text,
   .rts h2.text-center.title-text{font-size:30px;}

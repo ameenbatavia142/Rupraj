@@ -1,19 +1,23 @@
 ﻿<%@ Page Title="" Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="Copy of Certificate.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
-<script src="script.js"></script>
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" Runat="Server">
- <div class="col-md-12 text-center heding">
-        <h1 class="h2 text-center title-text">Certificates</h1> 
+<div class="rts">
+ <section class="aboutHero productHero">
+    <div class="container">
+        <div class="heroText">
+            <h1>Certificates</h1>
         </div>
+    </div>
+</section>
     <div class="gtco-section" data-section="faq">
       <div class="gtco-container">
         <div class="row">
                   
                     <div class="col-sm-12 col-md-12 col-lg-12 col-xs-12 responpadd mb0">
-                    <h2 class="text-left title-text" style="font-size:28px">Authorization <span>Certificates</span></h2>    
-                    <table runat="server">
+                    <h2 class="text-left title-text">Authorization <span>Certificates</span></h2>    
+                    <table runat="server" class="certificate-table">
                     <tr>
                     <td style="width:33%">
                     <asp:Image ID="Image1" runat="server" ImageUrl="~/images/Certificates/BEC-11.jpg" AlternateText="Rupraj Technical Services" CssClass="img-responsive" />
@@ -66,7 +70,6 @@
           </div>
       </div>
     </div>
-
-    
+</div>
 </asp:Content>
 

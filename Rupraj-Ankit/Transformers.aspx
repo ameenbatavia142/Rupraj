@@ -1,26 +1,30 @@
 ﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Transformers.aspx.cs" Inherits="_Default" %>
 
-<asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
+<asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>
-<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" Runat="Server">
-<div class="col-md-12 text-center heding">
-        <h1 class="h2 text-center title-text">Transformers </h1> 
+<asp:Content ID="Content2" ContentPlaceHolderID="ProductHero" Runat="Server">
+<section class="aboutHero productHero">
+    <div class="container">
+        <div class="heroText">
+            <h1>Transformers</h1>
         </div>
+    </div>
+</section>
 </asp:Content>
-<asp:Content ID="Content3" ContentPlaceHolderID="ContentPlaceHolder2" Runat="Server">
+<asp:Content ID="Content3" ContentPlaceHolderID="ProductBody" Runat="Server">
 <h3 class="product-title-text">Transformers </h3> 
-<p class="product-text" style="text-align:justify">We are pleased to introduce ourselves as the authorized channel partner of one of the leading manufacturers of Power and Distribution transformers in India, “PROLEC GE”. They have Modern large facilities in Monterrey (Mexico) and Chennai (India). 
+<p class="product-text">We are pleased to introduce ourselves as the authorized channel partner of one of the leading manufacturers of Power and Distribution transformers in India, “PROLEC GE”. They have Modern large facilities in Monterrey (Mexico) and Chennai (India). 
 The manufacturing plant in India is located at Thirumazhisai in Chennai, has a capacity of 3250 MVA per annum. Additionally they have augmented our capacity by 4000 MVA by commissioning a state of the art manufacturing facility at Kancheepuram near Chennai for large power transformers. There are excellent infrastructure facilities to manufacture / test Power transformers up to 315MVA / 400KV class.
 <br /><br />The products that are offered: </p>
 <h3 class="product-detils-text">Power Transformers</h3>
-<p class="product-text" style="text-align:justify">Rating from 5 MVA /33 KV to 315 MVA / 400 KV</p>
+<p class="product-text">Rating from 5 MVA /33 KV to 315 MVA / 400 KV</p>
 <asp:Image ID="img" runat="server" ImageUrl="~/images/transformer1.jpg" /><br /><br />
 <h3 class="product-detils-text">Distribution Transformers</h3>
-<p class="product-text" style="text-align:justify">Rating from 100 KVA / 11 KV to 3150 KVA/33 KV</p>
+<p class="product-text">Rating from 100 KVA / 11 KV to 3150 KVA/33 KV</p>
 <asp:Image ID="Image1" runat="server" ImageUrl="~/images/transformer2.jpg" /><br /><br />
  <h3 class="product-detils-text">Why GE ?</h3>
 
-<ol style="padding: 0;">
+<ol>
         <li class="main-text">One of the largest transformer manufactures in world</li>
         <li class="main-text">All transformers meet or exceed the Efficiency specified by the customers – The No Load Losses and Load Losses are guaranteed over the life of the transformer</li>
         <li class="main-text">The loss measurement tests are conducted with Total Transparency; any third party agency can do the tests on our transformers inside / outside our factory. Our customers can bring their own instruments to do the loss measurements. Some manufacturers fear to accord this level of transparency</li>

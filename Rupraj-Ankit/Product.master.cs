@@ -1,21 +1,11 @@
 ﻿using System;
 using System.Web.UI;
 
+// Product pages share the site layout (header, footer and the Quick Contact form) from
+// MasterPage.master, so the Quick Contact handler lives in MasterPage.master.cs only.
 public partial class Product : System.Web.UI.MasterPage
 {
     protected void Page_Load(object sender, EventArgs e)
     {
-    }
-
-    protected void btnsend_Click(object sender, EventArgs e)
-    {
-        string body = MailHelper.BuildTable("Contact - Rupraj website",
-            "Name:", txtname.Text,
-            "E-Mail Address:", txtemail.Text);
-
-        MailHelper.Send("Contact page From Website", body, txtemail.Text);
-
-        txtemail.Text = "";
-        txtname.Text = "";
     }
 }
