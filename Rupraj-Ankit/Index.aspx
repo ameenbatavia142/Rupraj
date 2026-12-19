@@ -29,45 +29,6 @@ Trusted Industrial Partner Since 1999
 </div>
 </section>
 
-<!-- STATS -->
-<section class="stats">
-<div class="container">
-<div class="row rts-row">
-<div class="col-md-3 col-sm-6">
-<div class="stat-box">
-<span class="stat-icon"><i class="fas fa-award" aria-hidden="true"></i></span>
-<h2>25+</h2>
-<p>Years Experience</p>
-</div>
-</div>
-
-<div class="col-md-3 col-sm-6">
-<div class="stat-box stat-white">
-<span class="stat-icon"><i class="fas fa-clipboard-check" aria-hidden="true"></i></span>
-<h2>350+</h2>
-<p>Projects Delivered</p>
-</div>
-</div>
-
-<div class="col-md-3 col-sm-6">
-<div class="stat-box stat-blue">
-<span class="stat-icon"><i class="fas fa-users" aria-hidden="true"></i></span>
-<h2>500+</h2>
-<p>Customers Served</p>
-</div>
-</div>
-
-<div class="col-md-3 col-sm-6">
-<div class="stat-box stat-orange">
-<span class="stat-icon"><i class="fas fa-industry" aria-hidden="true"></i></span>
-<h2>15+</h2>
-<p>Industries Served</p>
-</div>
-</div>
-</div>
-</div>
-</section>
-
 <!-- ABOUT -->
 <section class="section">
 <div class="container">

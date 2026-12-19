@@ -4,42 +4,18 @@
    overrides the existing design system. Nothing in the older files was edited.
    Uses the same variables (--rts-*) as css/rupraj.css.
 
-   1. Index: four statistic blocks (colours only)
+   1. Index: hero spacing (after removing the statistic blocks)
    2. Technology Partners page
    3. Contact page
    4. Header: Enquiry link and Resources panel position
    ========================================================================== */
 
-/* ---------- 1. Index: statistic blocks ----------
-   Graphite and steel. Size, text, spacing, typography and the responsive rules
-   in rupraj.css are untouched; only colours change.
-   White number contrast: charcoal 13.5:1, steel 6.2:1, navy 11.5:1, gunmetal 9.8:1.
-   Label text (#E4E9EE): 11.0, 5.1, 9.4 and 8.0:1. All pass WCAG AA. */
-.rts .stat-box{
-  background:#2A2F36;                                  /* charcoal */
-  color:#FFFFFF;
-  box-shadow:0 1px 2px rgba(20,24,30,.10),0 16px 36px rgba(20,24,30,.20);
+/* ---------- 1. Index: hero spacing ----------
+   The four statistic blocks were removed from Index.aspx. The hero used to keep
+   extra space at the bottom for them to overlap; that space is trimmed here. */
+@media (min-width:992px){
+  .rts .hero-section{padding-bottom:72px;}
 }
-.rts .stat-box:after{                                  /* fine muted-brass base line */
-  content:'';
-  position:absolute;
-  left:0;
-  right:0;
-  bottom:0;
-  height:3px;
-  background:#A58B63;
-  opacity:.9;
-}
-.rts .stat-box:hover{box-shadow:0 26px 54px rgba(20,24,30,.28);}
-.rts .stat-box p{color:#E4E9EE;}
-.rts .stat-icon{background:rgba(255,255,255,.09);color:#CDB890;}
-
-.rts .stat-white{background:#56626E;color:#FFFFFF;}    /* steel */
-.rts .stat-white .stat-icon{background:rgba(255,255,255,.12);color:#E2D3B3;}
-.rts .stat-blue{background:#143A66;color:#FFFFFF;}     /* deep navy */
-.rts .stat-blue .stat-icon{background:rgba(255,255,255,.10);color:#CDB890;}
-.rts .stat-orange{background:#3A4550;color:#FFFFFF;}   /* gunmetal */
-.rts .stat-orange .stat-icon{background:rgba(255,255,255,.10);color:#CDB890;}
 
 /* ---------- 2. Technology Partners ---------- */
 .rts .pt-wrap{padding:72px 0 96px;background:var(--rts-mist);}

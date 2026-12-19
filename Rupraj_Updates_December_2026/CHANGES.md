@@ -5,20 +5,21 @@ Folder layout
 - `Updated_Files/Rupraj-Ankit/`     copies of every new or changed file (the live ones are in `Rupraj-Ankit/`)
 
 ASP.NET pages must stay in `Rupraj-Ankit/` to work, so the changed files live there too.
-Nothing was edited in `rupraj.css`, `rupraj-inner.css`, `Index.aspx`, `Enquiry.aspx` or any `.cs` file.
+Nothing was edited in `rupraj.css`, `rupraj-inner.css`, `Enquiry.aspx` or any `.cs` file.
 
 ## Changed files
 | File | Change |
 |---|---|
-| `css/rupraj-update-2026-12.css` | NEW. Loaded last. Stats colours, Technology Partners layout, Contact layout, header fixes |
+| `css/rupraj-update-2026-12.css` | NEW. Loaded last. Hero spacing, Technology Partners layout, Contact layout, header fixes |
+| `Index.aspx` | Stats section removed |
 | `MasterPage.master` | Links the new CSS; Enquiry added to the header menu and the footer links; Resources menu item gets class `nav-resources` |
 | `Technology_Partners.aspx` | New card grid markup (same 10 logos, same names and descriptions) |
 | `Contact.aspx` | New card layout; Google Maps, `tel:` and `mailto:` links; Enquiry button |
 | `images/Technology/BEC-logo-clean.jpg`, `surya-logo-clean.jpg` | NEW copies of two logos with the grey square background turned white. Originals untouched |
 
-## 1. Index stats (colours only)
-Charcoal #2A2F36, steel #56626E, deep navy #143A66, gunmetal #3A4550. Muted brass icon and base line.
-Size, text, layout and responsive rules are unchanged. All text passes WCAG AA contrast.
+## 1. Index stats blocks
+REMOVED at your request: the four blocks (`<section class="stats">`) are gone from `Index.aspx`. The extra space the hero kept
+for them is trimmed in the new CSS (desktop only). The original page is in `Backup_Originals/`.
 
 ## 2. About image
 NOT done yet (you will supply the photo). When you have it: save it as `images/redesign/about-refinery.jpg`
