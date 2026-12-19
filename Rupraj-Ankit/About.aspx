@@ -62,7 +62,7 @@
 <span class="profile-role"><b>Founder</b></span>
 </div>
 </div>
-<p>Manish Rupani is a Partner at Rupraj since 1997 and fully dedicated since 2003. He is a Mechanical Engineering graduate from Jadavpur University, Kolkata, with prior experience with Hindustan Lever Ltd., F Harley & Co. Pvt. Ltd., and Keld Ellentoft India Pvt. Ltd.</p>
+<p>Manish Rupani has been associated with Rupraj as a Partner since 1997 and has been fully dedicated to the organisation since 2003. Histechnical expertise, business acumen, and commitment to continuous growth have contributed significantly to the company's development, expansion of its product portfolio, and strengthening of its industry presence.</p>
 <div class="profile-expertise">
 <p>Domain Expertise:</p>
 <ul>
@@ -86,12 +86,13 @@
 </div>
 </div>
 <p>
-Mihir Rupani is a Partner at Rupraj since 2000. He is a Mechanical Engineering graduate from VNIT, Nagpur. Before joning here he took work experience at Larsen & Toubro Ltd. (L&T). Over the past few years, he has played a key role in driving the company’s growth and successfully introducing several new products to expand its offerings.</p>
+Mihir Rupani has been associated with Rupraj as a Partner since 2000. He has been instrumental in driving Rupraj's business growth, strengthening its market presence, and spearheading the introduction of several innovative products. His strategic vision, technical expertise development have played a significant role in expanding the company's product portfolio and strengthening its position in the industry.</p>
 <div class="profile-expertise">
 <p>Domain Expertise:</p>
 <ul>
+    <li>Lighting Solutions</li>
 <li>Process Measuring Instruments</li>
-<li>Lighting Solutions</li>
+
 <li>Belt Conveyor Accessories</li>
 </ul>
 </div>

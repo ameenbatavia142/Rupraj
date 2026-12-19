@@ -12,183 +12,85 @@
         </div>
     </div>
 </section>
-		<div class="gtco-section Partners" id="gtco-portfolio" data-section="portfolio">
-			<div class="gtco-container">
-				<div class="row">					
-						<h2 class="text-center title-text">Mechanical Products<span class="line"></span></h2>
-                        <div class="col-md-12 col-md-offset-0">                
-				  <!-- Carousel items -->
-                   <div class="carousel-inner"> 	
-                  <div class="col-sm-4 col-md-4 col-lg-4 col-xs-12 responpadd">
-                    <div class="partnerCard">
-                    <div class="partnerTop">
-                    <a href="#" target="_blank"><img src="images/Technology/electrozavod-logo.jpg" alt="Electrozavod"/></a>
-                    </div>
 
-                    <div class="partnerBottom">
-                    <b>Electrozavod</b>
-                    <p>Power & Industrial Solutions</p>
-                    </div></div></div>
+<!-- PARTNER LOGOS: one same-size logo window per partner, grouped by product range -->
+<section class="pt-wrap">
+<div class="container">
 
-                    <div class="col-sm-4 col-md-4 col-lg-4 col-xs-12 responpadd">
-                    <div class="partnerCard">
-                    <div class="partnerTop">
-                    <a href="#" target="_blank"><img src="images/Technology/techflow-logo.jpg" alt="techflow"/></a>
-                    </div>
+<div class="pt-group">
+<div class="pt-head"><h2>Mechanical Products</h2><span class="pt-count">5 Partners</span></div>
+<ul class="pt-grid">
+<li class="pt-card">
+<div class="pt-logo"><img src="images/Technology/electrozavod-logo.jpg" alt="Electrozavod" width="200" height="100" loading="lazy" /></div>
+<div class="pt-info"><h3>Electrozavod</h3>
+<p>Power &amp; Industrial Solutions</p></div>
+</li>
+<li class="pt-card">
+<div class="pt-logo"><img src="images/Technology/techflow-logo.jpg" alt="techflow" width="200" height="100" loading="lazy" /></div>
+<div class="pt-info"><h3>Techflow</h3></div>
+</li>
+<li class="pt-card">
+<div class="pt-logo"><img src="images/Technology/gff-logo.jpg" alt="GFF Logo" width="200" height="100" loading="lazy" /></div>
+<div class="pt-info"><h3>Genuine Filters &amp; Fabrics</h3>
+<p>Filter Bags &amp; Cages</p></div>
+</li>
+<li class="pt-card">
+<div class="pt-logo"><img src="images/Technology/FHPL-logo.jpg" alt="Mechnical Products" width="180" height="180" loading="lazy" /></div>
+<div class="pt-info"><h3>F Harley &amp; Co Pvt Ltd</h3>
+<p>Dust Supression System </p></div>
+</li>
+<li class="pt-card">
+<div class="pt-logo"><img src="images/Technology/maxflow-logo.jpg" alt="Mechnical Products" width="180" height="180" loading="lazy" /></div>
+<div class="pt-info"><h3>Max Flow</h3></div>
+</li>
+</ul>
+</div>
 
-                    <div class="partnerBottom">
-                    <b>Techflow</b>                   
-                    </div></div></div>
+<div class="pt-group">
+<div class="pt-head"><h2>Electrical Products</h2><span class="pt-count">2 Partners</span></div>
+<ul class="pt-grid">
+<li class="pt-card">
+<div class="pt-logo"><img src="images/Technology/surya-logo-clean.jpg" alt="Surya Logo" width="180" height="180" loading="lazy" /></div>
+<div class="pt-info"><h3>Surya Roshni Ltd</h3>
+<p>LED Light Fixtures &amp; Solutions</p></div>
+</li>
+<li class="pt-card">
+<div class="pt-logo"><img src="images/Technology/BEC-logo-clean.jpg" alt="BEC Logo" width="180" height="180" loading="lazy" /></div>
+<div class="pt-info"><h3>B.E.C. CONDUITS PVT. LTd.</h3></div>
+</li>
+</ul>
+</div>
 
+<div class="pt-group">
+<div class="pt-head"><h2>Instrument Products</h2><span class="pt-count">3 Partners</span></div>
+<ul class="pt-grid">
+<li class="pt-card">
+<div class="pt-logo"><img src="images/Technology/testo-logo.jpg" alt="Testo Logo" width="180" height="180" loading="lazy" /></div>
+<div class="pt-info"><h3>Testo India Pvt Ltd</h3>
+<p>Process Measuring Instruments</p></div>
+</li>
+<li class="pt-card">
+<div class="pt-logo"><img src="images/Technology/hitech-logo.jpg" alt="hitech Logo" width="180" height="180" loading="lazy" /></div>
+<div class="pt-info"><h3>HiTech Empowring Industries</h3></div>
+</li>
+<li class="pt-card">
+<div class="pt-logo"><img src="images/Technology/Sai-logo.jpg" alt="Sai Logo" width="180" height="180" loading="lazy" /></div>
+<div class="pt-info"><h3>Sai Control Systems<br /> Pvt Ltd</h3></div>
+</li>
+</ul>
+</div>
 
-                    <div class="col-sm-4 col-md-4 col-lg-4 col-xs-12 responpadd">
-                    <div class="partnerCard">
-                    <div class="partnerTop">
-                    <a href="#" target="_blank"><img src="images/Technology/gff-logo.jpg" alt="GFF Logo"/></a>
-                    </div>
-
-                    <div class="partnerBottom">
-                    <b>Genuine Filters & Fabrics</b>
-                    <p>Filter Bags & Cages</p>                   
-                    </div></div></div>
-                   
-
-                    <div class="col-sm-4 col-md-4 col-lg-4 col-xs-12 responpadd">
-                    <div class="partnerCard">
-                    <div class="partnerTop">
-                    <a href="#" target="_blank"><img src="images/Technology/FHPL-logo.jpg" alt="Mechnical Products"/></a>
-                    </div>
-
-                    <div class="partnerBottom">
-                    <b>F Harley & Co Pvt Ltd</b>
-                    <p>Dust Supression System </p>                   
-                    </div></div></div>
-                   
-
-                    <div class="col-sm-4 col-md-4 col-lg-4 col-xs-12 responpadd">
-                    <div class="partnerCard">
-                    <div class="partnerTop">
-                    <a href="#" target="_blank"><img src="images/Technology/maxflow-logo.jpg" alt="Mechnical Products"/></a>
-                    </div>
-
-                    <div class="partnerBottom">
-                    <b>Max Flow</b>
-                    </div></div></div>
-                   
-                     </div>                    
-                     </div>                         
-				  </div>
-				</div>
-			</div>						
-			<br />
-
-            <div class="gtco-section Partners1" id="Div1" data-section="portfolio">
-			<div class="gtco-container">
-				<div class="row">					
-						<h2 class="text-center title-text">Electrical Products<span class="line"></span></h2>						
-                        <div class="col-sm-12 col-md-12 col-lg-12 col-xs-12 responpadd mb0">               
-				  <!-- Carousel items -->
-				  <div class="carousel-inner">
-                  <div class="col-sm-4 col-md-4 col-lg-4 col-xs-12 responpadd">
-                    <div class="partnerCard">
-                    <div class="partnerTop">
-                    <a href="#" target="_blank"><img src="images/Technology/Surya-logo.jpg" alt="Surya Logo"/></a>
-                    </div>
-
-                    <div class="partnerBottom">
-                    <b>Surya Roshni Ltd</b>
-                    <p>LED Light Fixtures & Solutions</p>
-                    </div></div></div>
-
-
-                    <div class="col-sm-4 col-md-4 col-lg-4 col-xs-12 responpadd">
-                    <div class="partnerCard">
-                    <div class="partnerTop">
-                    <a href="#" target="_blank"><img src="images/Technology/bec-logo.jpg" alt="BEC Logo"/></a>
-                    </div>
-
-                    <div class="partnerBottom">
-                    <b>B.E.C. CONDUITS PVT. LTd.</b>
-                    </div></div></div>
-
-
-                    </div>
-                    </div>   
-				  </div>
-				</div>
-			</div>			
-            <br />
-
-             <div class="gtco-section Partners" id="Div2" data-section="portfolio">
-			<div class="gtco-container">
-				<div class="row">					
-						<h2 class="text-center title-text">Instrument Products<span class="line"></span></h2>						
-                        <div class="col-sm-12 col-md-12 col-lg-12 col-xs-12 responpadd mb0">          
-				  <!-- Carousel items -->
-				  <div class="carousel-inner">
-
-                   <div class="col-sm-4 col-md-4 col-lg-4 col-xs-12 responpadd">
-                    <div class="partnerCard">
-                    <div class="partnerTop">
-                    <a href="#" target="_blank"><img src="images/Technology/Testo-logo.jpg" alt="Testo Logo"/></a>
-                    </div>
-
-                    <div class="partnerBottom">
-                    <b>Testo India Pvt Ltd</b>
-                    <p>Process Measuring Instruments</p>
-                    </div></div></div>
-
-
-                     <div class="col-sm-4 col-md-4 col-lg-4 col-xs-12 responpadd">
-                    <div class="partnerCard">
-                    <div class="partnerTop">
-                    <a href="#" target="_blank"><img src="images/Technology/hitech-logo.jpg" alt="hitech Logo"/></a>
-                    </div>
-
-                    <div class="partnerBottom">
-                    <b>HiTech Empowring Industries</b>
-                    </div></div></div>
-
-
-                   <div class="col-sm-4 col-md-4 col-lg-4 col-xs-12 responpadd">
-                    <div class="partnerCard">
-                    <div class="partnerTop">
-                    <a href="#" target="_blank"><img src="images/Technology/Sai-logo.jpg" alt="Sai Logo"/></a>
-                    </div>
-
-                    <div class="partnerBottom">
-                    <b>Sai Control Systems<br /> Pvt Ltd</b>
-                    </div></div></div>
-                     
-                     
-                    </div>
-                    </div>   
-				  </div>
-				</div>
-			</div><br />
-            
-              <div class="gtco-section Partners1" id="Div3" data-section="portfolio">
-			<div class="gtco-container">
-				<div class="row">					
-						<h2 class="text-center title-text">Pipes Products<span class="line"></span></h2>
-                       <div class="col-sm-12 col-md-12 col-lg-12 col-xs-12 responpadd mb0">   
-                        <div class="col-sm-4 col-md-4 col-lg-4 col-xs-12 responpadd">
-                    <div class="partnerCard">
-                    <div class="partnerTop">
-                    <a href="#" target="_blank"><img src="images/Technology/Surya-logo.jpg" alt="Surya Logo"/></a>
-                    </div>
-
-                    <div class="partnerBottom">
-                    <b>Surya Roshni Ltd <br />( Surya Prakash ) </b>
-                    <p>MS & GI Pipes & Hollow Sections</p>
-                    </div></div></div>
-                    
-                    						
-                     </div>  
-				  </div>
-				</div>
-			</div>			
-		<br />
+<div class="pt-group">
+<div class="pt-head"><h2>Pipes Products</h2><span class="pt-count">1 Partner</span></div>
+<ul class="pt-grid">
+<li class="pt-card">
+<div class="pt-logo"><img src="images/Technology/surya-logo-clean.jpg" alt="Surya Logo" width="180" height="180" loading="lazy" /></div>
+<div class="pt-info"><h3>Surya Roshni Ltd <br />( Surya Prakash ) </h3>
+<p>MS &amp; GI Pipes &amp; Hollow Sections</p></div>
+</li>
+</ul>
+</div>
+</div>
+</section>
 </div>
 </asp:Content>
-

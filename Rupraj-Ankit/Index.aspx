@@ -44,7 +44,7 @@ Trusted Industrial Partner Since 1999
 <div class="col-md-3 col-sm-6">
 <div class="stat-box stat-white">
 <span class="stat-icon"><i class="fas fa-clipboard-check" aria-hidden="true"></i></span>
-<h2>1000+</h2>
+<h2>350+</h2>
 <p>Projects Delivered</p>
 </div>
 </div>
@@ -79,9 +79,13 @@ Trusted Industrial Partner Since 1999
 <h2>About <span>Rupraj Technical Services</span></h2>
 
 <p>
-Since 1999, Rupraj Technical Services has been delivering innovative engineering solutions to industries across India.
-Our focus on quality, performance and customer satisfaction has made us a trusted name in industrial products and services.</p>
-
+Rupraj Technical Services has been engaged in the area of Air Pollution Control since its
+inception. Headquartered in Ahmedabad, India, the Company has developed its product range
+through a dynamic process of diversified growth while always keeping at the back of its mind
+establishing the goodwill and deep rooted values of customer service & high quality of products
+& services.<br><br>
+The company has enhanced its technology base through several tie ups, to bring the latest
+developments in the area of Air Pollution Control & offer the same to its clients.
 </div>
 </div>
 
@@ -200,7 +204,7 @@ Our focus on quality, performance and customer satisfaction has made us a truste
 <div class="cta-panel">
 <h2>Looking for Reliable Industrial Solutions?</h2>
 <p>Get in touch with our experts today.</p>
-<a href="Contact.aspx" class="btn-main">Request a Quote</a>
+<a href="Contact.aspx" class="btn-main">Talk to Our Experts</a>
 </div>
 </div>
 

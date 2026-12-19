@@ -13,7 +13,7 @@
 
 </asp:Content>
 <asp:Content ID="Content3" ContentPlaceHolderID="ProductBody" Runat="Server">
-<h2 class="product-title-text">Street Light Poles & High Mast Lighting Solutions</h2>
+<h2 class="product-title-text">High Mast & Street Light Poles</h2>
 <p class="product-text">Rupraj offers a complete range of High Mast Lighting Systems and Street Light Poles designed to provide safe, uniform, and energy-efficient illumination for roads, industrial facilities, ports, 
 public spaces, and infrastructure projects. Manufactured using high-quality materials and engineered to international standards, our lighting structures deliver exceptional strength, durability, and long-term performance in demanding outdoor environments.</p>
 <hr />

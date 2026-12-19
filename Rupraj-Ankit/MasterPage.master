@@ -54,6 +54,7 @@
 	<!-- Rupraj design system + inner pages (load last) -->
 	<link rel="stylesheet" href="css/rupraj.css" />
 	<link rel="stylesheet" href="css/rupraj-inner.css" />
+	<link rel="stylesheet" href="css/rupraj-update-2026-12.css" />
 
     <asp:ContentPlaceHolder id="head" runat="server">
     </asp:ContentPlaceHolder>
@@ -107,11 +108,11 @@
              <ul class="dropdown-menu4">
             <li><a class="dropdown-toggle8" href="#">Lighting Solutions<span class="caret"></span></a>
             <ul class="dropdown-menu8">
-            <li><a href="Luminaries.aspx">Luminaries</a></li>
+            <li><a href="Luminaries.aspx">LED Luminaries</a></li>
             <li><a href="Luminaries-1.aspx">Street light Poles & High Mast</a></li>
             </ul>
             </li>
-            <li><a href="Thermal-Imager.aspx">Thermal imaging</a></li>
+            
            
           </ul>
             </li>
@@ -146,13 +147,13 @@
         </li>
        
           <li><a href="Technology_Partners.aspx" >Technology Partners </a></li>
-          <li><a class="dropdown-toggle2">Resources <span class="caret"></span></a>
+          <li class="nav-resources"><a class="dropdown-toggle2">Resources <span class="caret"></span></a>
           <ul class="dropdown-menu2">
            <li><a href="Certificate.aspx">Certificates</a></li>
             <li><a href="Download.aspx">Catalogues</a></li>
           </ul>
           </li>
-          <%--<li><a href="Enquiry.aspx">Enquiry</a></li>--%>
+          <li><a href="Enquiry.aspx">Enquiry</a></li>
         <li><a href="Contact.aspx">Contact</a></li>
       </ul>
     </div>
@@ -187,7 +188,7 @@
 <p><i class="fas fa-location-dot"></i>
 303-Aatish Annexe, Nr Samarpan Flats,<br />Opp K P Hostel, Gulbai Tekra,<br />Ahmedabad, Gujarat.</p>
 
-<p><i class="fas fa-phone"></i>+91 (079) 26401052, 9909964842</p>
+<p><i class="fas fa-phone"></i>+91 079-26401052, +91 99099 64842</p>
 
 <p><i class="fas fa-envelope"></i><a href="mailto:sales@rupraj.com">sales@rupraj.com</a></p>
 
@@ -204,6 +205,7 @@
 <li><a href="Flue_Gas.aspx">Instrument Product Range</a></li>
 <li><a href="TMT-Bars.aspx">Steel Product Range</a></li>
 <li><a href="Technology_Partners.aspx">Technology Partners</a></li>
+<li><a href="Enquiry.aspx">Enquiry</a></li>
 <li><a href="Contact.aspx">Contact Us</a></li>
 </ul>
 
