@@ -15,6 +15,26 @@
 </section>
 
 
+<!-- ABOUT RUPRAJ -->
+
+<section class="spaceSec aboutIntro">
+<div class="container">
+<h2 class="sectionHeading">About Rupraj Technical Services</h2>
+<h3>Building Partnerships. Delivering Industrial Solutions.</h3>
+
+<p>Established in 1999, <b>Rupraj Technical Services</b> has built a strong presence in the industrial supply and project solutions sector, backed by over 25 years of industry experience, technical understanding and trusted business relationships.</p>
+
+<p>We specialise in providing a diverse range of products and solutions across Steel, Lighting, Industrial Equipment, Air Pollution Control Systems, Material Handling Solutions, Industrial Instruments and Electrical Products. Our comprehensive portfolio enables us to cater to the evolving requirements of industries, infrastructure developments, engineering projects and commercial establishments.</p>
+
+<p>Through strategic associations with reputed manufacturers and an extensive network of business partners, we focus on delivering quality-assured products, competitive sourcing and dependable supply solutions. Our approach combines product knowledge, technical proficiency and a thorough understanding of project requirements to ensure value at every stage of the procurement process.</p>
+
+<p>At Rupraj, we believe that lasting business relationships are built on trust, transparency and consistent performance. We strive to go beyond product supply by establishing ourselves as a dependable partner committed to supporting our customers' operational and project objectives.</p>
+
+<p class="aboutIntro-commit">Our commitment is simple: Deliver quality, build trust and create lasting business value.</p>
+</div>
+</section>
+
+
 <!-- MISSION + VISION -->
 
 <section class="spaceSec">
