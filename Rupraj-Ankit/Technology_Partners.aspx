@@ -61,27 +61,10 @@
 </ul>
 </div>
 
-<div class="pt-group">
-<div class="pt-head"><h2>Instrument Products</h2><span class="pt-count">3 Partners</span></div>
-<ul class="pt-grid">
-<li class="pt-card">
-<div class="pt-logo"><img src="images/Technology/testo-logo.jpg" alt="Testo Logo" width="180" height="180" loading="lazy" /></div>
-<div class="pt-info"><h3>Testo India Pvt Ltd</h3>
-<p>Process Measuring Instruments</p></div>
-</li>
-<li class="pt-card">
-<div class="pt-logo"><img src="images/Technology/hitech-logo.jpg" alt="hitech Logo" width="180" height="180" loading="lazy" /></div>
-<div class="pt-info"><h3>HiTech Empowring Industries</h3></div>
-</li>
-<li class="pt-card">
-<div class="pt-logo"><img src="images/Technology/Sai-logo.jpg" alt="Sai Logo" width="180" height="180" loading="lazy" /></div>
-<div class="pt-info"><h3>Sai Control Systems<br /> Pvt Ltd</h3></div>
-</li>
-</ul>
-</div>
+
 
 <div class="pt-group">
-<div class="pt-head"><h2>Pipes Products</h2><span class="pt-count">1 Partner</span></div>
+<div class="pt-head"><h2>Steel Products</h2><span class="pt-count">1 Partner</span></div>
 <ul class="pt-grid">
 <li class="pt-card">
 <div class="pt-logo"><img src="images/Technology/surya-logo-clean.jpg" alt="Surya Logo" width="180" height="180" loading="lazy" /></div>
