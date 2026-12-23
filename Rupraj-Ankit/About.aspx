@@ -172,30 +172,54 @@ Mihir Rupani has been associated with Rupraj as a Partner since 2000. He has bee
 
 <div class="container">
 
-<h2 class="sectionHeading">Why Choose Us</h2>
-<div class="row rts-row">
+<h2 class="sectionHeading">What Sets Us Apart</h2>
+<div class="row rts-row whyGrid">
 
-<div class="col-md-3 col-sm-6">
-<div class="whyBox rts-card"><span class="rts-icon"><i class="fa fa-check-circle" aria-hidden="true"></i></span><h4>Quality</h4>
-<p>Reliable and high standard services</p>
-</div>
-</div>
-
-<div class="col-md-3 col-sm-6">
-<div class="whyBox rts-card"><span class="rts-icon"><i class="fa fa-lightbulb-o" aria-hidden="true"></i></span><h4>Innovation</h4>
-<p>Modern and practical solutions</p>
+<div class="col-md-4 col-sm-6">
+<div class="whyBox rts-card">
+<span class="rts-icon"><i class="fa-solid fa-award" aria-hidden="true"></i></span>
+<h3>25+ Years of Industry Excellence</h3>
+<p>Backed by over two decades of industry experience, we bring extensive market knowledge, enduring business relationships and a proven commitment to customer satisfaction.</p>
 </div>
 </div>
 
-<div class="col-md-3 col-sm-6">
-<div class="whyBox rts-card"><span class="rts-icon"><i class="fa fa-users" aria-hidden="true"></i></span><h4>Expert Team</h4>
-<p>Skilled professionals and support</p>
+<div class="col-md-4 col-sm-6">
+<div class="whyBox rts-card">
+<span class="rts-icon"><i class="fa-solid fa-cubes" aria-hidden="true"></i></span>
+<h3>Integrated Project Solutions</h3>
+<p>Our diversified portfolio spans Steel, Lighting and Industrial Solutions, enabling us to deliver comprehensive procurement solutions through a single, dependable business partner.</p>
 </div>
 </div>
 
-<div class="col-md-3 col-sm-6">
-<div class="whyBox rts-card"><span class="rts-icon"><i class="fa fa-headphones" aria-hidden="true"></i></span><h4>Support</h4>
-<p>Fast and dedicated assistance</p>
+<div class="col-md-4 col-sm-6">
+<div class="whyBox rts-card">
+<span class="rts-icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></span>
+<h3>Established Manufacturer Partnerships</h3>
+<p>Our longstanding associations with reputed manufacturers provide access to quality-assured products, competitive sourcing and dependable supply networks.</p>
+</div>
+</div>
+
+<div class="col-md-4 col-sm-6">
+<div class="whyBox rts-card">
+<span class="rts-icon"><i class="fa-solid fa-gears" aria-hidden="true"></i></span>
+<h3>Technical Competence &amp; Expertise</h3>
+<p>Our technical proficiency and industry understanding enable us to address complex project specifications, uphold stringent quality benchmarks and meet applicable compliance requirements.</p>
+</div>
+</div>
+
+<div class="col-md-4 col-sm-6">
+<div class="whyBox rts-card">
+<span class="rts-icon"><i class="fa-solid fa-truck-fast" aria-hidden="true"></i></span>
+<h3>Pan-India Supply Network</h3>
+<p>Supported by an extensive distribution network and established logistics capabilities, we facilitate efficient product sourcing and reliable deliveries across diverse geographical markets in India.</p>
+</div>
+</div>
+
+<div class="col-md-4 col-sm-6">
+<div class="whyBox rts-card">
+<span class="rts-icon"><i class="fa-solid fa-headset" aria-hidden="true"></i></span>
+<h3>Customer-Centric Commitment</h3>
+<p>We prioritise long-term business relationships through personalised assistance, responsive communication and dedicated support at every stage of the procurement lifecycle, from initial consultation to final delivery.</p>
 </div>
 </div>
 
