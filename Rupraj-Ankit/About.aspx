@@ -123,72 +123,9 @@ Mihir Rupani has been associated with Rupraj as a Partner since 2000. He has bee
 </div>
 </section>
 
-<!-- TIMELINE -->
-
-<section class="spaceSec">
-
-<div class="container">
-
-<h2 class="sectionHeading">Our Journey</h2>
-
-<div class="timeline">
-
-<div class="timeCard-slot">
-<div class="timeCard rts-card">
-<h4>1997</h4><p>Commenced operations from Rajkot with a focus on industrial products.</p>
-</div>
-</div>
-
-<div class="timeCard-slot">
-<div class="timeCard rts-card">
-<h4>1999</h4><p>Expanded into the field of conveyor belts and accessories.</p>
-</div>
-</div>
-
-<div class="timeCard-slot">
-<div class="timeCard rts-card">
-<h4>2002</h4><p>Diversified into process measuring instrument solutions.</p>
-</div>
-</div>
-
-<div class="timeCard-slot">
-<div class="timeCard rts-card">
-<h4>2003</h4><p>Relocated operations to Ahmedabad.</p>
-</div>
-</div>
-</div>
-<div class="timeline">
-<div class="timeCard-slot">
-<div class="timeCard rts-card">
-<h4>2004</h4><p>Expanded into the field of air pollution control products.</p>
-</div>
-</div>
-
-<div class="timeCard-slot">
-<div class="timeCard rts-card">
-<h4>2003</h4><p>Relocated operations to Ahmedabad.</p>
-</div>
-</div>
-
-<div class="timeCard-slot">
-<div class="timeCard rts-card">
-<h4>2003</h4><p>Relocated operations to Ahmedabad.</p>
-</div>
-</div>
-
-<div class="timeCard-slot">
-<div class="timeCard rts-card">
-<h4>2003</h4><p>Relocated operations to Ahmedabad.</p>
-</div>
-</div>
-</div>
-</div>
-</section>
-
-
 <!-- WHY CHOOSE US -->
 
-<section class="spaceSec bg-mist">
+<section class="spaceSec">
 
 <div class="container">
 
