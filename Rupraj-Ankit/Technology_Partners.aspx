@@ -64,12 +64,22 @@
 
 
 <div class="pt-group">
-<div class="pt-head"><h2>Steel Products</h2><span class="pt-count">1 Partner</span></div>
+<div class="pt-head"><h2>Steel Products</h2><span class="pt-count">3 Partners</span></div>
 <ul class="pt-grid">
 <li class="pt-card">
 <div class="pt-logo"><img src="images/Technology/surya-logo-clean.jpg" alt="Surya Logo" width="180" height="180" loading="lazy" /></div>
 <div class="pt-info"><h3>Surya Roshni Ltd <br />( Surya Prakash ) </h3>
 <p>MS &amp; GI Pipes &amp; Hollow Sections</p></div>
+</li>
+<li class="pt-card">
+<div class="pt-logo"><img src="images/Technology/sail-logo.png" alt="SAIL Logo" width="180" height="180" loading="lazy" /></div>
+<div class="pt-info"><h3>Steel Authority of India Limited</h3>
+<p>TMT Bars &amp; Steel Plates</p></div>
+</li>
+<li class="pt-card">
+<div class="pt-logo"><img src="images/Technology/jindal-steel-logo.png" alt="Jindal Steel Logo" width="200" height="100" loading="lazy" /></div>
+<div class="pt-info"><h3>Jindal Steel Limited</h3>
+<p>TMT Bars &amp; Structural Steels</p></div>
 </li>
 </ul>
 </div>
