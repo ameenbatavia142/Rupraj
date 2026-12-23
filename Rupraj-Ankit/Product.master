@@ -140,9 +140,9 @@
               </div>
               <div class="gtco-accordion-content" style="display: block;">
                 <div class="inner">
-                  <h3 class="sidebarpoint"><a href="TMT-Bars.aspx">TMT Bars</a></h3>
                   <h3 class="sidebarpoint"><a href="Pipes.aspx">Pipes</a></h3>
                   <h3 class="sidebarpoint"><a href="Structural-Steel.aspx">Structural Steel</a></h3>
+                  <h3 class="sidebarpoint"><a href="TMT-Bars.aspx">TMT Bars</a></h3>
                   <h3 class="sidebarpoint"><a href="Pipe-Fittings.aspx">Pipe Fittings</a></h3>
                 </div>
               </div>

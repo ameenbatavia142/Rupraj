@@ -142,9 +142,9 @@
             </li>
             <li><a  class="dropdown-toggle6" href="#">Steel Range <span class="caret"></span></a>
               <ul class="dropdown-menu6">
-           <li><a href="TMT-Bars.aspx">TMT Bars</a></li>
             <li><a href="Pipes.aspx">Pipes</a></li>            
             <li><a href="Structural-Steel.aspx">Structural Steel</a></li>
+           <li><a href="TMT-Bars.aspx">TMT Bars</a></li>
             <li><a href="Pipe-Fittings.aspx">Pipe Fittings</a></li>
            
           </ul>
