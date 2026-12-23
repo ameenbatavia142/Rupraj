@@ -185,6 +185,18 @@ Mihir Rupani has been associated with Rupraj as a Partner since 2000. He has bee
 </div>
 
 </section>
+
+<!-- NATIONWIDE NETWORK -->
+
+<section class="spaceSec bg-mist networkBand">
+<div class="container">
+<h2 class="sectionHeading">Our Nationwide Network of Partnerships</h2>
+<p class="networkLead">Building strong business alliances and delivering reliable solutions across India</p>
+<a class="networkMap" href="images/nationwide-network.jpg" target="_blank" rel="noopener" title="View the map full size">
+<img class="img-responsive" src="images/nationwide-network.jpg" width="1536" height="1024" loading="lazy" alt="Map of India showing the Rupraj partnership network across Gujarat, Rajasthan, Haryana, Delhi, Uttar Pradesh, Bihar, Jharkhand, West Bengal, Odisha, Chhattisgarh, Madhya Pradesh, Maharashtra, Telangana, Andhra Pradesh, Karnataka and Tamil Nadu" />
+</a>
+</div>
+</section>
 </div>
 
 </asp:Content>
