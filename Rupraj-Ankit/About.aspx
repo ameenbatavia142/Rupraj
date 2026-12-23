@@ -202,7 +202,7 @@ Mihir Rupani has been associated with Rupraj as a Partner since 2000. He has bee
 <div class="col-md-4 col-sm-6">
 <div class="whyBox rts-card">
 <span class="rts-icon"><i class="fa-solid fa-gears" aria-hidden="true"></i></span>
-<h3>Technical Competence &amp; Expertise</h3>
+<h3>Technical Capabilities & Solutions</h3>
 <p>Our technical proficiency and industry understanding enable us to address complex project specifications, uphold stringent quality benchmarks and meet applicable compliance requirements.</p>
 </div>
 </div>
