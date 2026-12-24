@@ -86,3 +86,9 @@ Rupraj-Ankit/images/testimonial_photo.png
 Rupraj-Ankit/images/testimonialdubbol.png
 Rupraj-Ankit/images/tunnel.jpg
 Rupraj-Ankit/images/compressed-air.jpg
+Rupraj-Ankit/images/belt-safety1.jpg
+Rupraj-Ankit/images/belt-safety2.jpg
+Rupraj-Ankit/images/belt-safety3.jpg
+Rupraj-Ankit/images/belt-safety4.jpg
+Rupraj-Ankit/images/belt-safety5.jpg
+Rupraj-Ankit/images/belt-safety6.jpg

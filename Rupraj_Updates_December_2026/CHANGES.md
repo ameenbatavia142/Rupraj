@@ -59,3 +59,4 @@ Three cards (Visit Us, Call Us, Email Us) with icons, then map and an Enquiry pa
 
 `Updated_Files/` and the server zip hold the current version of every new or changed file.
 - `Others.aspx`: flow meter section removed (`images/compressed-air.jpg` deleted); picture alignment and instrument headings tidied.
+- Belt Safety Switches removed from the menus and sitemap. Delete `Belt-Safety.aspx` and `Belt-Safety.aspx.cs` on the server.
