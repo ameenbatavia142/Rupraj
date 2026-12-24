@@ -58,3 +58,4 @@ Three cards (Visit Us, Call Us, Email Us) with icons, then map and an Enquiry pa
 - Unused images deleted. `Deleted_Images.txt` lists them, to delete on the server too. They remain in git history.
 
 `Updated_Files/` and the server zip hold the current version of every new or changed file.
+- `Others.aspx`: flow meter section removed (`images/compressed-air.jpg` deleted); picture alignment and instrument headings tidied.
