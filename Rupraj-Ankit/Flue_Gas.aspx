@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="~/Flue_Gas.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="Flue Gas Analyzers | Rupraj Technical Services" MetaDescription="Flue gas analysis instruments from Rupraj Technical Services, Ahmedabad." Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="~/Flue_Gas.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>

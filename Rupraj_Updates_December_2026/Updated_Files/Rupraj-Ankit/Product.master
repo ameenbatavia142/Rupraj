@@ -1,0 +1,165 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="Product.master.cs" Inherits="Product" %>
+
+<%--
+    Product pages = shared site layout (MasterPage.master: top bar, header, footer, scripts)
+    + the product sidebar defined here.
+
+    Placeholders for product pages:
+      ProductHead  page-specific <head> content (optional)
+      ProductHero  the banner at the top of the page
+      ProductBody  the content column next to the sidebar
+--%>
+
+<asp:Content ID="ProductHeadContent" ContentPlaceHolderID="head" runat="server">
+    <asp:ContentPlaceHolder ID="ProductHead" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+
+<asp:Content ID="ProductPageContent" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
+<div class="rts">
+
+    <asp:ContentPlaceHolder ID="ProductHero" runat="server">
+    </asp:ContentPlaceHolder>
+
+    <div class="gtco-section product-shell" data-section="faq">
+      <div class="gtco-container">
+        <div class="row">
+        <div class="col-sm-12 col-md-12 col-xs-12 col-lg-12 p0 product-columns">
+
+        <!-- PRODUCT SIDEBAR -->
+        <div class="col-sm-4 col-md-4 col-lg-4 col-xs-12 responpadd product-sidebar">
+
+            <div class="gtco-accordion active">
+              <div class="gtco-accordion-heading bb">
+                <div class="icon"><i class="fas fa-chevron-right" aria-hidden="true"></i></div>
+                <h4 class="category-title">Mechanical Products</h4>
+              </div>
+              <div class="gtco-accordion-content" style="display: block;">
+                <div class="inner">
+                  <div class="gtco-accordion">
+                    <div class="gtco-accordion-heading">
+                      <div class="icon-1"><img src="images/arro-blue.png" alt="" /></div>
+                      <h3>Air Pollution Control</h3>
+                    </div>
+                    <div class="gtco-accordion-content" style="display: none;">
+                      <div class="inner">
+                        <ul class="sidebar-list">
+                          <li><a href="Filter-Bags-and-Bags-Cages.aspx">Filter Bags</a></li>
+                          <li><a href="Bags-Cages.aspx">Wire Cages</a></li>
+                          <li><a href="Dust-Supression.aspx">Dust Suppression Systems</a></li>
+                          <li><a href="Dust-Collectors.aspx">Dust Collectors</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="gtco-accordion">
+                    <div class="gtco-accordion-heading bb">
+                      <div class="icon-1"><img src="images/arro-blue.png" alt="" /></div>
+                      <h3>Material Handling</h3>
+                    </div>
+                    <div class="gtco-accordion-content" style="display: none;">
+                      <div class="inner">
+                        <ul class="sidebar-list">
+                          <li><a href="Belt-Conveyor.aspx">Idlers and Rollers</a></li>
+                          <li><a href="Belt-Conveyor-Pulleys.aspx">Belt Conveyor Pulleys &amp; Frames</a></li>
+                          <li><a href="Bulk-Flow.aspx">Bulk Solid Flow </a></li>
+                          <li><a href="BeltPro.aspx">Splicing And Repair Materials</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <h3 class="sidebarpoint"><a href="Sonic-Horns.aspx">Sonic Horns</a></h3>
+                  <h3 class="sidebarpoint"><a href="Industrial-Fans.aspx">Industrial Fans</a></h3>
+                </div>
+              </div>
+            </div>
+
+            <div class="gtco-accordion active">
+              <div class="gtco-accordion-heading bb">
+                <div class="icon"><i class="fas fa-chevron-right" aria-hidden="true"></i></div>
+                <h4 class="category-title">Electrical Product Range</h4>
+              </div>
+              <div class="gtco-accordion-content" style="display: block;">
+                <div class="inner">
+                  <div class="gtco-accordion">
+                    <div class="gtco-accordion-heading bb">
+                      <div class="icon-1"><img src="images/arro-blue.png" alt="" /></div>
+                      <h3>Lighting Solutions</h3>
+                    </div>
+                    <div class="gtco-accordion-content" style="display: none;">
+                      <div class="inner">
+                        <ul class="sidebar-list">
+                          <li><a href="Luminaries.aspx">Luminaries</a></li>
+                          <li><a href="Luminaries-1.aspx">Street light Poles &amp; High Mast</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <h3 class="sidebarpoint"><a href="Thermal-Imager.aspx">Thermal Imaging</a></h3>
+                </div>
+              </div>
+            </div>
+
+            <div class="gtco-accordion active">
+              <div class="gtco-accordion-heading bb">
+                <div class="icon"><i class="fas fa-chevron-right" aria-hidden="true"></i></div>
+                <h4 class="category-title">Instrument Product Range</h4>
+              </div>
+              <div class="gtco-accordion-content" style="display: block;">
+                <div class="inner">
+                  <div class="gtco-accordion">
+                    <div class="gtco-accordion-heading bb">
+                      <div class="icon-1"><img src="images/arro-blue.png" alt="" /></div>
+                      <h3>Process Parameter Instruments</h3>
+                    </div>
+                    <div class="gtco-accordion-content" style="display: none;">
+                      <div class="inner">
+                        <ul class="sidebar-list">
+                          <li><a href="Flue_Gas.aspx">Flue Gas Analyzer</a></li>
+                          <li><a href="Pressure.aspx">Pressure</a></li>
+                          <li><a href="#!">Anemometer</a></li>
+                          <li><a href="Temperature1.aspx">Temperature </a></li>
+                          <li><a href="Humidity.aspx">Humidity</a></li>
+                          <li><a href="Data-Loggers.aspx">Data logger</a></li>
+                          <li><a href="Others.aspx">Measurement Instruments</a></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <h3 class="sidebarpoint"><a href="Electrical-Instruments.aspx">Electrical Instruments</a></h3>
+                  <h3 class="sidebarpoint"><a href="Belt-Safety.aspx">Belt Safety Switches</a></h3>
+                  <h3 class="sidebarpoint"><a href="#">Environment &amp; Safety Instruments</a></h3>
+                </div>
+              </div>
+            </div>
+
+            <div class="gtco-accordion active">
+              <div class="gtco-accordion-heading bb">
+                <div class="icon"><i class="fas fa-chevron-right" aria-hidden="true"></i></div>
+                <h4 class="category-title">Steel Range</h4>
+              </div>
+              <div class="gtco-accordion-content" style="display: block;">
+                <div class="inner">
+                  <h3 class="sidebarpoint"><a href="Pipes.aspx">Pipes</a></h3>
+                  <h3 class="sidebarpoint"><a href="Structural-Steel.aspx">Structural Steel</a></h3>
+                  <h3 class="sidebarpoint"><a href="TMT-Bars.aspx">TMT Bars</a></h3>
+                  <h3 class="sidebarpoint"><a href="Pipe-Fittings.aspx">Pipe Fittings</a></h3>
+                </div>
+              </div>
+            </div>
+
+        </div>
+
+        <!-- PAGE CONTENT -->
+        <div class="col-sm-8 col-md-8 col-lg-8 col-xs-12 responpadd mb0 product-main">
+            <asp:ContentPlaceHolder ID="ProductBody" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+
+        </div>
+        </div>
+      </div>
+    </div>
+
+</div>
+</asp:Content>

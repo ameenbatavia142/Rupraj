@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Belt-Safety.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="Belt Safety Switches | Rupraj Technical Services" MetaDescription="Conveyor belt safety switches from Rupraj Technical Services, Ahmedabad." Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Belt-Safety.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>

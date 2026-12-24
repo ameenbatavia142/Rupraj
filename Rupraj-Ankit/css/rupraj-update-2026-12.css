@@ -328,3 +328,12 @@
   .rts .networkBand p.networkLead{margin-bottom:26px;font-size:17px;}
   .rts .networkMap img{aspect-ratio:1180/1024;object-fit:cover;object-position:40% 50%;}
 }
+
+/* ---------- Product pages on phones: content first, product menu below ---------- */
+@media (max-width:767px){
+  .rts .product-columns{display:flex;flex-direction:column;}
+  .rts .product-columns > .product-main{order:-1;margin-bottom:32px;}
+}
+
+/* Short captions under product pictures: centred, not stretched to full width. */
+.rts .product-image-table p{text-align:center;hyphens:manual;}

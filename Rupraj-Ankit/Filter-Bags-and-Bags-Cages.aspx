@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Filter-Bags-and-Bags-Cages.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="Industrial Filter Bags | Rupraj Technical Services" MetaDescription="Industrial filter bags for dust collection from Rupraj Technical Services, Ahmedabad." Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Filter-Bags-and-Bags-Cages.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>

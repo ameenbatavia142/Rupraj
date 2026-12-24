@@ -24,7 +24,7 @@
     <div class="gtco-section product-shell" data-section="faq">
       <div class="gtco-container">
         <div class="row">
-        <div class="col-sm-12 col-md-12 col-xs-12 col-lg-12 p0">
+        <div class="col-sm-12 col-md-12 col-xs-12 col-lg-12 p0 product-columns">
 
         <!-- PRODUCT SIDEBAR -->
         <div class="col-sm-4 col-md-4 col-lg-4 col-xs-12 responpadd product-sidebar">

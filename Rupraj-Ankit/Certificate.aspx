@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="Certificate.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="Authorisation Certificates | Rupraj Technical Services" MetaDescription="Dealership and authorisation certificates of Rupraj Technical Services." Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="Certificate.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
 </asp:Content>

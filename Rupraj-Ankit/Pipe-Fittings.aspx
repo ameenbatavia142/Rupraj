@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Pipe-Fittings.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="Pipe Fittings | Rupraj Technical Services" MetaDescription="Elbows, tees, couplings, unions, adapters and other pipe fittings from Rupraj Technical Services." Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Pipe-Fittings.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>
@@ -13,7 +13,7 @@
 </asp:Content>
 <asp:Content ID="Content3" ContentPlaceHolderID="ProductBody" Runat="Server">
 <h2 class="product-title-text">Pipe Fittings</h2>
-<asp:Image ID="Image1" runat="server" ImageUrl="~/images/pipe-fittings.jpg" AlternateText="Filter Bags" class="img-responsive" /><br />
+<asp:Image ID="Image1" runat="server" ImageUrl="~/images/pipe-fittings.jpg" AlternateText="Pipe fittings" class="img-responsive" /><br />
 <p class="product-text">
  
 Welcome to Rupraj Technical Services, your trusted source for a wide range of high-quality pipe fittings designed for industrial, commercial, and residential applications. We understand the importance of reliable fittings in maintaining the smooth and efficient flow of fluids and gases across piping systems.

@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Bulk-Flow.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="Bulk Solid Flow Equipment | Rupraj Technical Services" MetaDescription="Bulk solid flow and handling equipment from Rupraj Technical Services, Ahmedabad." Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Bulk-Flow.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>

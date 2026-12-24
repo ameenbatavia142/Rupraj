@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="MasterPage.master" AutoEventWireup="true" CodeFile="About.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="About Us | Rupraj Technical Services" MetaDescription="About Rupraj Technical Services, an Ahmedabad based industrial supply and project solutions company established in 1999." Language="C#" MasterPageFile="MasterPage.master" AutoEventWireup="true" CodeFile="About.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
 </asp:Content>

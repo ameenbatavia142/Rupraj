@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Structural-Steel.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="Structural Steel | Rupraj Technical Services" MetaDescription="M.S. plates and structural steel products from Rupraj Technical Services, Ahmedabad." Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Structural-Steel.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>

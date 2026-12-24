@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Thermal-Imager.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="Thermal Imaging Cameras | Rupraj Technical Services" MetaDescription="Thermal imaging solutions for maintenance and inspection from Rupraj Technical Services." Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Thermal-Imager.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>

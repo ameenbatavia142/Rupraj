@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Sonic-Horns.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="Sonic Horns | Rupraj Technical Services" MetaDescription="Acoustic cleaning sonic horns from Rupraj Technical Services, Ahmedabad." Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Sonic-Horns.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>
@@ -13,7 +13,7 @@
 </asp:Content>
 <asp:Content ID="Content3" ContentPlaceHolderID="ProductBody" Runat="Server">
 <h2 class="product-title-text">Nirafon Acoustic Cleaning Systems</h2> 
-<asp:Image ID="Image1" runat="server" ImageUrl="~/images/sonic-1.jpg" AlternateText="Filter Bags" class="img-responsive" /><br />
+<asp:Image ID="Image1" runat="server" ImageUrl="~/images/sonic-1.jpg" AlternateText="Acoustic cleaning horn" class="img-responsive" /><br />
 <p class="product-text"><b>Intelligent Acoustic Cleaning for Maximum Plant Efficiency</b><br />
  Nirafon Acoustic Cleaning Systems (Sonic Horns) use powerful low-frequency sound waves to remove dust, soot, ash, and other particulate deposits from industrial equipment without physical contact. By generating controlled acoustic energy, the system effectively cleans difficult-to-reach areas while the plant remains in operation.
  <br /><br />
@@ -22,7 +22,7 @@
  <hr />
 
   <h2 class="product-title-text">Nirafon Cleaning Sound Device (NCSD)</h2>  
- <asp:Image ID="Image2" runat="server" ImageUrl="~/images/sonic-2.jpg" AlternateText="Filter Bags" class="img-responsive" /><br /><br />
+ <asp:Image ID="Image2" runat="server" ImageUrl="~/images/sonic-2.jpg" AlternateText="Nirafon cleaning sound device with horn" class="img-responsive" /><br /><br />
  <p class="product-text">  
  The Nirafon Cleaning Sound Device (NCSD) is specially engineered for extremely high temperature applications where conventional acoustic horns are ineffective.
  <br /><br />
@@ -31,7 +31,7 @@
  <hr />
   
   <h2 class="product-title-text">Horn Models</h2>
-  <asp:Image ID="Image3" runat="server" ImageUrl="~/images/Horn1.jpg" AlternateText="Filter Bags" class="img-responsive" /><br />
+  <asp:Image ID="Image3" runat="server" ImageUrl="~/images/Horn1.jpg" AlternateText="Acoustic cleaning horn models" class="img-responsive" /><br />
       <p class="product-text">Accumulation of soot, ash, dust, and other particulate matter on industrial equipment surfaces leads to reduced efficiency and increased operational and maintenance costs. Conventional cleaning methods such as soot blowing, mechanical rapping, poking, and hammering are often ineffective, costly, and may cause damage to equipment.<br /><br />
      Nirafon Acoustic Cleaning Systems offer a cost-effective and reliable alternative by removing deposits through controlled acoustic energy, ensuring gentle cleaning without mechanical damage. These systems feature low capital, operating, and maintenance costs, along with high operational flexibility, resulting in significant overall savings.<br /><br />
      The patented Nirafon Cleaning Sound Device (NCSD) further enhances capability by enabling effective cleaning in extremely high-temperature zones up to 1400°C, such as boilers. Developed through extensive research, development, and successful field applications, it represents an advanced evolution in acoustic cleaning technology.</p>
@@ -144,7 +144,7 @@
     Enhances performance of pulse jet and reverse air systems by reducing pressure drop and extending bag life. Minimizes compressed air consumption and improves hopper flow, suitable for delicate filter media like glass fiber bags.
     <br /><br />
     <b>Fans / Blowers</b><br />
-    <asp:Image ID="Image5" runat="server" ImageUrl="~/images/Horn4.jpg" AlternateText="Filter Bags" class="img-responsive" /><br />
+    <asp:Image ID="Image5" runat="server" ImageUrl="~/images/Horn4.jpg" AlternateText="Industrial plant equipment and ducting" class="img-responsive" /><br />
     Effectively removes material buildup from impellers, reducing imbalance and vibration levels. Ensures uniform online cleaning, extends bearing life, minimizes shutdowns, and improves overall fan reliability and availability.
     <br /><br />
     <b>Electrostatic Precipitators (ESP)</b><br />
@@ -154,7 +154,7 @@
     Maintains clean tube surfaces to ensure efficient heat transfer and reduced pressure drop. Minimizes cleaning shutdowns and downtime, resulting in improved equipment availability and operational efficiency.
     <br /><br />
     <b>Hoppers / Bins / Silos</b><br />
-    <asp:Image ID="Image4" runat="server" ImageUrl="~/images/Horn2.jpg" AlternateText="Filter Bags" class="img-responsive" />
+    <asp:Image ID="Image4" runat="server" ImageUrl="~/images/Horn2.jpg" AlternateText="Diagrams of material build-up inside hoppers" class="img-responsive" />
     Provides an effective solution for material flow issues such as wall buildup, ratholing, and bridging/arching across a wide range of materials. Reduces the need for manual intervention, improves equipment availability, and eliminates structural damage caused by vibrators, hammering, or poking.
     <br /><br />
     <b>Spray Dryers & Cyclones</b><br />

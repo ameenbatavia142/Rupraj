@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Belt-Conveyor-Pulleys.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="Belt Conveyor Pulleys and Frames | Rupraj Technical Services" MetaDescription="Belt conveyor pulleys and frames for bulk material handling, supplied by Rupraj Technical Services." Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Belt-Conveyor-Pulleys.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>

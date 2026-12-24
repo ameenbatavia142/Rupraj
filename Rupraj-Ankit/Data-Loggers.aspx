@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Data-Loggers.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="Testo Data Loggers | Rupraj Technical Services" MetaDescription="Testo data loggers for industrial monitoring, available from Rupraj Technical Services." Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Data-Loggers.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>

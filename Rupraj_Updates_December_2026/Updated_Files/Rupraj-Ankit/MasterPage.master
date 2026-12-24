@@ -9,17 +9,13 @@
 	<title>RupRaj Technical Services</title>
 	<meta name="viewport" content="width=device-width, initial-scale=1" />
 	<meta name="author" content="Rupraj Technical Services" />
+	<!-- Favicon -->
+	<link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="~/favicon.ico" />
+	<link rel="icon" type="image/png" sizes="32x32" href="~/favicon-32x32.png" />
+	<link rel="icon" type="image/png" sizes="16x16" href="~/favicon-16x16.png" />
+	<link rel="icon" type="image/png" sizes="192x192" href="~/favicon-192x192.png" />
+	<link rel="apple-touch-icon" sizes="180x180" href="~/apple-touch-icon.png" />
 
-  	<!-- Facebook and Twitter integration -->
-	<meta property="og:title" content=""/>
-	<meta property="og:image" content=""/>
-	<meta property="og:url" content=""/>
-	<meta property="og:site_name" content=""/>
-	<meta property="og:description" content=""/>
-	<meta name="twitter:title" content="" />
-	<meta name="twitter:image" content="" />
-	<meta name="twitter:url" content="" />
-	<meta name="twitter:card" content="" />
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/v4-shims.min.css" />
 
@@ -136,9 +132,9 @@
             </li>
             <li><a  class="dropdown-toggle6" href="#">Steel Range <span class="caret"></span></a>
               <ul class="dropdown-menu6">
-           <li><a href="TMT-Bars.aspx">TMT Bars</a></li>
             <li><a href="Pipes.aspx">Pipes</a></li>            
             <li><a href="Structural-Steel.aspx">Structural Steel</a></li>
+           <li><a href="TMT-Bars.aspx">TMT Bars</a></li>
             <li><a href="Pipe-Fittings.aspx">Pipe Fittings</a></li>
            
           </ul>
@@ -238,7 +234,7 @@
 <hr class="footer-divider">
 <div class="row">
 <div class="col-md-12">
-<p class="copyright text-center">© 2026 Rupraj Technical Services. All Rights Reserved.<br />Designed & Developed by
+<p class="copyright text-center">© <%= DateTime.Now.Year %> Rupraj Technical Services. All Rights Reserved.<br />Designed & Developed by
 <a href="http://bantechnologies.in/">BAN Technologies</a>
 </p>
 

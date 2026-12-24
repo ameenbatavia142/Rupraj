@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Dust-Collectors.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="Industrial Dust Collectors | Rupraj Technical Services" MetaDescription="Industrial dust collectors for air pollution control from Rupraj Technical Services, Ahmedabad." Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Dust-Collectors.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>

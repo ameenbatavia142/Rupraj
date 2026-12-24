@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Surya-Pipe.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="Surya Steel Pipes | Rupraj Technical Services" MetaDescription="Surya steel pipes supplied by Rupraj Technical Services, Ahmedabad." Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Surya-Pipe.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>

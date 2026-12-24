@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Luminaries.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="LED Luminaires | Rupraj Technical Services" MetaDescription="LED luminaires for industrial and commercial lighting from Rupraj Technical Services." Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Luminaries.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>

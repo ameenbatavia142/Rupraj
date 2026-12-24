@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Luminaries-1.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="Street Light Poles and High Mast Lighting | Rupraj Technical Services" MetaDescription="Street light poles and high mast lighting solutions from Rupraj Technical Services." Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Luminaries-1.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>

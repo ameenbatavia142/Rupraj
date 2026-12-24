@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Electrical-Instruments.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="Electrical Testing Instruments | Rupraj Technical Services" MetaDescription="Multimeters, insulation testers, earth testers, clamp meters and transformer test kits from Rupraj Technical Services." Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Electrical-Instruments.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>

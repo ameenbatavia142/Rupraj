@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Pipes.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="Steel Pipes and Hollow Sections | Rupraj Technical Services" MetaDescription="MS ERW pipes, GI pipes, square and rectangular hollow sections and CS seamless pipes from Rupraj Technical Services." Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Pipes.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>

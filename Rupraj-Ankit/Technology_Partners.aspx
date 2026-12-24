@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="Technology_Partners.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="Technology Partners | Rupraj Technical Services" MetaDescription="The manufacturers and brands Rupraj Technical Services works with." Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="Technology_Partners.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
 </asp:Content>
@@ -35,12 +35,12 @@
 <p>Filter Bags &amp; Cages</p></div>
 </li>
 <li class="pt-card">
-<div class="pt-logo"><img src="images/Technology/FHPL-logo.jpg" alt="Mechnical Products" width="180" height="180" loading="lazy" /></div>
+<div class="pt-logo"><img src="images/Technology/FHPL-logo.jpg" alt="Mechanical Products" width="180" height="180" loading="lazy" /></div>
 <div class="pt-info"><h3>F Harley &amp; Co Pvt Ltd</h3>
-<p>Dust Supression System </p></div>
+<p>Dust Suppression System</p></div>
 </li>
 <li class="pt-card">
-<div class="pt-logo"><img src="images/Technology/maxflow-logo.jpg" alt="Mechnical Products" width="180" height="180" loading="lazy" /></div>
+<div class="pt-logo"><img src="images/Technology/maxflow-logo.jpg" alt="Mechanical Products" width="180" height="180" loading="lazy" /></div>
 <div class="pt-info"><h3>Max Flow</h3></div>
 </li>
 </ul>

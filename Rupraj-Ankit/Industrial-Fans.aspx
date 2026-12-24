@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Industrial-Fans.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="Industrial Fans and Blowers | Rupraj Technical Services" MetaDescription="Industrial centrifugal and axial fans and blowers from Rupraj Technical Services." Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Industrial-Fans.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>

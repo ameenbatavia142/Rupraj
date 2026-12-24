@@ -5,7 +5,7 @@ Folder layout
 - `Updated_Files/Rupraj-Ankit/`     copies of every new or changed file (the live ones are in `Rupraj-Ankit/`)
 
 ASP.NET pages must stay in `Rupraj-Ankit/` to work, so the changed files live there too.
-Nothing was edited in `rupraj.css`, `rupraj-inner.css`, `Enquiry.aspx` or any `.cs` file.
+Nothing was edited in `rupraj.css` or `rupraj-inner.css`.
 
 ## Changed files
 | File | Change |
@@ -45,3 +45,16 @@ Three cards (Visit Us, Call Us, Email Us) with icons, then map and an Enquiry pa
 - The Surya logo is used for both Electrical and Pipes, as on the old page.
 - Six unused logo files (Keld, Kleen-Air, Motwane, Power-Max, KEC, Skipper) were left out, as you asked.
 - Git: the project is a git repository, so `git diff` also shows every change.
+
+# Later changes (24 December 2026)
+
+- `Pipes.aspx`: new product content; same product image.
+- `Technology_Partners.aspx`: added Steel Authority of India Limited and Jindal Steel Limited under Steel Products
+  (`images/Technology/sail-logo.png`, `jindal-steel-logo.png`).
+- Phones: product content now shows above the product menu (`Product.master`, `css/rupraj-update-2026-12.css`).
+- Search and sharing: a title and description on every page, share tags (`MasterPage.master.cs`), `sitemap.xml`, `robots.txt`.
+- Spelling "Dust Suppression" corrected; footer year now updates itself.
+- Image descriptions corrected; captions on Electrical Instruments are centred.
+- Unused images deleted. `Deleted_Images.txt` lists them, to delete on the server too. They remain in git history.
+
+`Updated_Files/` and the server zip hold the current version of every new or changed file.

@@ -3,6 +3,26 @@ using System.Web.UI;
 
 public partial class MasterPage : System.Web.UI.MasterPage
 {
+    protected void Page_PreRender(object sender, EventArgs e)
+    {
+        // Title and description shown when a page is shared (WhatsApp, LinkedIn, etc.).
+        const string site = "https://www.rupraj.com";
+        AddMeta("property", "og:type", "website");
+        AddMeta("property", "og:site_name", "Rupraj Technical Services");
+        AddMeta("property", "og:title", Page.Title);
+        AddMeta("property", "og:description", Page.MetaDescription);
+        AddMeta("property", "og:url", site + Request.Url.AbsolutePath);
+        AddMeta("property", "og:image", site + ResolveUrl("~/rupraj-logo-icon.png"));
+        AddMeta("name", "twitter:card", "summary");
+    }
+
+    private void AddMeta(string attribute, string key, string content)
+    {
+        var meta = new System.Web.UI.HtmlControls.HtmlMeta { Content = content ?? "" };
+        meta.Attributes[attribute] = key;
+        Page.Header.Controls.Add(meta);
+    }
+
     protected void Page_Load(object sender, EventArgs e)
     {
     }

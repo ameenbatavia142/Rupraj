@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Others.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="Industrial Measurement and Testing Instruments | Rupraj Technical Services" MetaDescription="Industrial measurement and testing instruments from Rupraj Technical Services." Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="Others.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>

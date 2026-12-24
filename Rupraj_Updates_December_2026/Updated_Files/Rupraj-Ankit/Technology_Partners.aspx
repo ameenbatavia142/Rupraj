@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="Technology_Partners.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="Technology Partners | Rupraj Technical Services" MetaDescription="The manufacturers and brands Rupraj Technical Services works with." Language="C#" MasterPageFile="~/MasterPage.master" AutoEventWireup="true" CodeFile="Technology_Partners.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="head" Runat="Server">
 </asp:Content>
@@ -35,12 +35,12 @@
 <p>Filter Bags &amp; Cages</p></div>
 </li>
 <li class="pt-card">
-<div class="pt-logo"><img src="images/Technology/FHPL-logo.jpg" alt="Mechnical Products" width="180" height="180" loading="lazy" /></div>
+<div class="pt-logo"><img src="images/Technology/FHPL-logo.jpg" alt="Mechanical Products" width="180" height="180" loading="lazy" /></div>
 <div class="pt-info"><h3>F Harley &amp; Co Pvt Ltd</h3>
-<p>Dust Supression System </p></div>
+<p>Dust Suppression System</p></div>
 </li>
 <li class="pt-card">
-<div class="pt-logo"><img src="images/Technology/maxflow-logo.jpg" alt="Mechnical Products" width="180" height="180" loading="lazy" /></div>
+<div class="pt-logo"><img src="images/Technology/maxflow-logo.jpg" alt="Mechanical Products" width="180" height="180" loading="lazy" /></div>
 <div class="pt-info"><h3>Max Flow</h3></div>
 </li>
 </ul>
@@ -61,32 +61,25 @@
 </ul>
 </div>
 
-<div class="pt-group">
-<div class="pt-head"><h2>Instrument Products</h2><span class="pt-count">3 Partners</span></div>
-<ul class="pt-grid">
-<li class="pt-card">
-<div class="pt-logo"><img src="images/Technology/testo-logo.jpg" alt="Testo Logo" width="180" height="180" loading="lazy" /></div>
-<div class="pt-info"><h3>Testo India Pvt Ltd</h3>
-<p>Process Measuring Instruments</p></div>
-</li>
-<li class="pt-card">
-<div class="pt-logo"><img src="images/Technology/hitech-logo.jpg" alt="hitech Logo" width="180" height="180" loading="lazy" /></div>
-<div class="pt-info"><h3>HiTech Empowring Industries</h3></div>
-</li>
-<li class="pt-card">
-<div class="pt-logo"><img src="images/Technology/Sai-logo.jpg" alt="Sai Logo" width="180" height="180" loading="lazy" /></div>
-<div class="pt-info"><h3>Sai Control Systems<br /> Pvt Ltd</h3></div>
-</li>
-</ul>
-</div>
+
 
 <div class="pt-group">
-<div class="pt-head"><h2>Pipes Products</h2><span class="pt-count">1 Partner</span></div>
+<div class="pt-head"><h2>Steel Products</h2><span class="pt-count">3 Partners</span></div>
 <ul class="pt-grid">
 <li class="pt-card">
 <div class="pt-logo"><img src="images/Technology/surya-logo-clean.jpg" alt="Surya Logo" width="180" height="180" loading="lazy" /></div>
 <div class="pt-info"><h3>Surya Roshni Ltd <br />( Surya Prakash ) </h3>
 <p>MS &amp; GI Pipes &amp; Hollow Sections</p></div>
+</li>
+<li class="pt-card">
+<div class="pt-logo"><img src="images/Technology/sail-logo.png" alt="SAIL Logo" width="180" height="180" loading="lazy" /></div>
+<div class="pt-info"><h3>Steel Authority of India Limited</h3>
+<p>TMT Bars &amp; Steel Plates</p></div>
+</li>
+<li class="pt-card">
+<div class="pt-logo"><img src="images/Technology/jindal-steel-logo.png" alt="Jindal Steel Logo" width="200" height="100" loading="lazy" /></div>
+<div class="pt-info"><h3>Jindal Steel Limited</h3>
+<p>TMT Bars &amp; Structural Steels</p></div>
 </li>
 </ul>
 </div>

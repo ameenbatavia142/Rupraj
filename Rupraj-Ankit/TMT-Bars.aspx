@@ -1,4 +1,4 @@
-﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="TMT-Bars.aspx.cs" Inherits="_Default" %>
+﻿<%@ Page Title="TMT Bars | Rupraj Technical Services" MetaDescription="TMT bars in a range of grades and sizes from Rupraj Technical Services, Ahmedabad." Language="C#" MasterPageFile="~/Product.master" AutoEventWireup="true" CodeFile="TMT-Bars.aspx.cs" Inherits="_Default" %>
 
 <asp:Content ID="Content1" ContentPlaceHolderID="ProductHead" Runat="Server">
 </asp:Content>
@@ -14,7 +14,7 @@
 <asp:Content ID="Content3" ContentPlaceHolderID="ProductBody" Runat="Server">
 <h2 class="product-title-text">TMT Bars</h2>
 <p class="product-text">
- <asp:Image ID="Image1" runat="server" ImageUrl="~/images/TMT-Bars1.jpg" AlternateText="Filter Bags" class="img-responsive" /><br />
+ <asp:Image ID="Image1" runat="server" ImageUrl="~/images/TMT-Bars1.jpg" AlternateText="TMT bars" class="img-responsive" /><br />
 
         <b>Premium TMT Bars for Strong & Durable Construction</b><br />
         At RupRaj Technical Services, we supply high-quality Thermo Mechanically Treated (TMT) Bars that deliver exceptional strength, flexibility, and long-lasting durability for all types of construction projects. 
